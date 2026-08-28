@@ -1,0 +1,54 @@
+name: Prediction
+category: engagement
+objective: Make a specific, testable prediction about a future outcome in the audience's domain, creating a reason to watch, discuss, and later evaluate.
+psychological_mechanism: Commitment, anticipation, and resolution. A specific prediction creates a stake in the outcome — for the author and for the audience. The prediction creates anticipation and a later opportunity for resolution, which can drive engagement both at the time of the prediction and at the time of evaluation.
+target_audiences: Audiences interested in future developments in their domain; domains with foreseeable developments (technology trends, product outcomes, market movements).
+best_use_cases: Domains with foreseeable developments; particularly engaging when the audience has a stake in the outcome.
+required_inputs:
+  - A specific, falsifiable prediction with a time frame where possible.
+  - A real basis or reasoning for the prediction.
+  - A plan to revisit or invite evaluation when the outcome is known.
+generation_process: Identify a foreseeable development, make a specific falsifiable prediction with a basis, acknowledge uncertainty, plan to revisit.
+structure:
+  - Make a specific, falsifiable prediction with a time frame where possible.
+  - Provide the reasoning or basis for the prediction.
+  - Acknowledge uncertainty where appropriate.
+  - Plan to revisit or invite evaluation when the outcome is known.
+constraints: >
+  Predictions should be specific enough to be evaluated; vague predictions are
+  unfalsifiable and not useful. The reasoning should be real. Consider the author's
+  credibility trajectory: repeated failed predictions damage authority.
+examples:
+  - "A post predicting a specific technology trend or outcome with a time frame and reasoning."
+  - "A post predicting the outcome of a current debate or development in the audience's domain."
+anti_patterns:
+  - Vague or unfalsifiable predictions.
+  - Predictions made purely for engagement without belief.
+  - Overconfident predictions that damage credibility when wrong.
+failure_modes:
+  - Credibility erosion if predictions repeatedly fail.
+  - Audience disengagement if predictions feel like content farming.
+  - Backlash if a prediction is perceived as irresponsible.
+recommended_metrics:
+  - comments (discussion of the prediction)
+  - shares (if the prediction is compelling)
+  - profile_visits (if the author becomes a source for predictions)
+  - later follow-up engagement when the outcome is known
+variants:
+  - Trend-prediction: predicting a directional trend.
+  - Outcome-prediction: predicting a specific outcome.
+  - Evaluation-prediction: predicting how something will be evaluated later.
+composable_with:
+  - data_driven_revelation
+  - industry_prediction
+  - curiosity_gap
+incompatible_with: none inherently; prediction is a content type that can combine with authority or engagement frameworks.
+evidence: >
+  theory: commitment and consistency (Cialdini), anticipation and reward prediction.
+  evidence: mechanism plausible; author credibility effects are real. hypothesis:
+  higher engagement and anticipation than non-prediction equivalents when the
+  prediction is specific and the author has credibility, with follow-up engagement
+  at evaluation time.
+confidence: Promising (for engagement and anticipation); variable (for credibility effects)
+performance_history: none
+status: Untested in target domain

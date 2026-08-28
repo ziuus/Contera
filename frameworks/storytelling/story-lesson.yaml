@@ -1,0 +1,55 @@
+name: Story → Lesson
+category: storytelling
+objective: Capture attention and create receptivity through a narrative, then deliver a lesson or insight that the story makes emotionally accessible.
+psychological_mechanism: Narrative transportation and concrete illustration. A story engages attention and emotion, reduces resistance, and creates a receptive state; the lesson attached to the story becomes more accessible and memorable than an abstract claim. The story is the carrier; the lesson is the payload.
+target_audiences: Audiences that respond to narrative. Educational audiences. Persuasion contexts where narrative makes the point more accessible.
+best_use_cases: Educational content, insight-sharing, persuasion where narrative makes the point more accessible, any context where a concrete story carries value.
+required_inputs:
+  - A specific, concrete, real or credibly framed story.
+  - A story arc with a recognizable situation and a moment of realization, conflict, or resolution.
+  - A lesson that actually follows from the story.
+  - Connection of the lesson to the audience's situation.
+generation_process: Tell a specific, concrete story, build to a moment of realization or resolution, extract the lesson explicitly, connect the lesson to the audience.
+structure:
+  - Tell a specific, concrete story with a recognizable situation and arc.
+  - Build to a moment of realization, conflict, or resolution.
+  - Extract the lesson explicitly.
+  - Connect the lesson to the audience's situation.
+constraints: >
+  The story must be real or credibly framed; fabricated stories damage trust.
+  The lesson must actually follow from the story; a non-sequitur lesson wastes
+  the story's effect. The story should be relevant to the audience.
+examples:
+  - "A post telling a story about a specific experience and extracting a lesson the audience can apply."
+  - "A story illustrating a non-obvious insight in a way that makes it accessible."
+anti_patterns:
+  - Stories without a real lesson.
+  - Lessons that do not follow from the story.
+  - Fabricated or exaggerated stories.
+failure_modes:
+  - Audience disengagement if the story is not compelling.
+  - Skepticism if the story is perceived as fabricated.
+  - Lost value if the lesson is weak or disconnected.
+recommended_metrics:
+  - comments
+  - shares
+  - saves
+  - profile_visits
+variants:
+  - Personal story to lesson: the author's own story.
+  - Observed story to lesson: a story the author witnessed or learned about.
+  - Composite story to lesson: a story drawn from multiple experiences, framed honestly.
+composable_with:
+  - original_insight
+  - failure_insight
+  - transformation
+  - data_driven_revelation
+incompatible_with: none inherently; story to lesson is a content type that can combine with many frameworks
+evidence: >
+  theory: Narrative transportation (Green and Brock, 2000), concreteness and memory,
+  narrative persuasion. evidence: Validated for engagement and memory; mechanism
+  is strong. hypothesis: Effective when the story is real and compelling and the
+  lesson is relevant; story quality and lesson relevance are the constraints.
+confidence: Validated
+performance_history: none
+status: Untested in target domain

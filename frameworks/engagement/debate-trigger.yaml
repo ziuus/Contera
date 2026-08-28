@@ -1,0 +1,53 @@
+name: Debate Trigger
+category: engagement
+objective: Introduce a structured, substantive controversy that invites the audience to take a position and argue it.
+psychological_mechanism: Argumentativeness and identity-linked opinion. People enjoy and engage with debates where they have a clear position and perceive the debate as legitimate. A well-framed debate trigger gives the audience a position to adopt and defend.
+target_audiences: Audiences that enjoy argument as a form of engagement; topics with legitimate disagreement in the audience's domain.
+best_use_cases: Topics with legitimate disagreement in the audience's domain; contexts where the audience enjoys argument as a form of engagement.
+required_inputs:
+  - A specific, bounded question or proposition with genuine two-sided merit.
+  - Awareness of the major positions and their strongest arguments.
+  - A framing that invites substance over noise.
+generation_process: Identify a genuine two-sided debate, present the strongest case for each position fairly, make the stakes clear, avoid a predetermined forced answer.
+structure:
+  - Pose a specific, bounded question or proposition with genuine two-sided merit.
+  - Present the strongest case for each major position fairly (or let the audience supply the other side).
+  - Avoid a predetermined, forced answer that makes the debate feel performative.
+  - Make the stakes or implications clear so positions feel worth taking.
+constraints: >
+  The debate must be genuine — both sides must have real merit. Avoid topics where
+  one side is factually or ethically untenable. Structure should invite substance
+  over noise.
+examples:
+  - "A post posing a specific question about a technology choice with real arguments on both sides."
+  - "A post framing a methodological debate in the audience's domain."
+anti_patterns:
+  - False equivalence where one side is clearly wrong.
+  - Debate topics that are personal or invasive.
+  - Performative debate where the author's position is a sham.
+failure_modes:
+  - Debate devolving into hostility.
+  - Audience fatigue from constant debate content.
+  - Perceived as polarizing rather than intellectual.
+recommended_metrics:
+  - comments (volume and argument quality)
+  - replies
+  - shares with position-taking
+  - Evaluate whether the debate generates substance or noise.
+variants:
+  - Question-debate: posing an open question with two strong answers.
+  - Position-debate: taking a position and inviting counter-argument.
+  - Format-debate: using a structured format to frame the debate.
+composable_with:
+  - controversial_claim
+  - tribalism (if the debate aligns with group boundaries — but high risk)
+  - curiosity_gap
+incompatible_with: myth_busting when the debate is framed as a settled question being reopened without cause.
+evidence: >
+  theory: argumentativeness, motivated reasoning. evidence: mechanism plausible;
+  quality of engagement variable. hypothesis: higher comment volume and engagement
+  than non-debate equivalents when the debate is genuine and well-framed, with
+  variable quality of engagement.
+confidence: Promising (for engagement volume); variable (for engagement quality)
+performance_history: none
+status: Untested in target domain

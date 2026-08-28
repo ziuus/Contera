@@ -1,0 +1,51 @@
+name: ROI-Driven Argument
+category: conversion
+objective: Persuade by framing the decision in terms of measurable return on investment, cost, or value, appealing to the audience's rational-economic evaluation.
+psychological_mechanism: Loss aversion and cost-benefit evaluation. When the audience evaluates a decision in economic or resource terms, framing the argument in terms of ROI, cost savings, or value created aligns with their decision framework and can reduce emotional resistance.
+target_audiences: B2B audiences. Business audiences. Investment-decision audiences. Audiences that evaluate decisions in cost and return terms. Technology and infrastructure audiences used to ROI justification.
+best_use_cases: B2B. Business audiences. Investment decisions. Tooling or infrastructure decisions. Any context where the audience evaluates cost and return. Particularly effective for technology and infrastructure decisions.
+required_inputs:
+  - A decision the audience makes in cost/benefit terms.
+  - A plausible basis for the ROI estimate (data, assumptions, prior results).
+  - Understanding of the audience's cost structure and decision criteria.
+  - A clear framing of the net effect.
+generation_process: Define the investment or status quo cost, estimate the return with clear assumptions, address time frame and risk, present the net effect, connect to the audience's specific cost structure.
+structure:
+  - Define the cost of the status quo or the investment required.
+  - Quantify or estimate the return, savings, or value created.
+  - Address the time frame and risk.
+  - Make the decision concrete: what is gained, what is spent, what is the net effect.
+constraints: ROI claims must be plausible and ideally grounded in real data or clear assumptions. The audience must actually make decisions in ROI terms. Avoid false precision.
+examples:
+  - A post arguing for a tooling investment by quantifying the time or cost saved versus the investment.
+  - A business argument framing a decision in terms of net value created over a defined time frame.
+anti_patterns:
+  - Invented or unsupported ROI numbers.
+  - ROI framing for decisions the audience does not make on economic grounds.
+  - Over-reliance on ROI when trust, risk, or fit are the actual blockers.
+failure_modes:
+  - Skepticism if the numbers are unsupported.
+  - Misalignment if ROI is not the audience's decision lens.
+  - Conversion failure if ROI is right but trust or risk is the barrier.
+recommended_metrics:
+  - click_through_rate
+  - replies
+  - dms
+  - leads
+  - signups
+  - conversion_rate
+variants:
+  - Cost-of-inaction argument: framing the status quo as costly.
+  - Investment framing: framing the cost as investment with expected return.
+  - Comparative ROI: comparing options on an ROI basis.
+composable_with:
+  - case_study
+  - data_driven_revelation
+  - risk_reversal
+  - pain_proof_solution
+  - social_proof
+incompatible_with: frameworks that appeal primarily to emotion or identity without an economic component, unless ROI is one layer among several
+evidence: "theory: Loss aversion (Kahneman & Tversky, 1979), cost-benefit evaluation, economic decision-making, framing. evidence: Validated for business and economic decision contexts; mechanism is sound. hypothesis: Effective for audiences that decide on economic grounds; audience fit and number quality are the constraints."
+confidence: Validated
+performance_history: none
+status: Untested in target domain

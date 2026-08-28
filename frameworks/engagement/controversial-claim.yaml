@@ -1,0 +1,53 @@
+name: Controversial-but-Defensible Claim
+category: engagement
+objective: Make a claim that provokes discussion because it is surprising or debatable but can be defended with reasoning or evidence.
+psychological_mechanism: Prediction error combined with perceived intellectual legitimacy. A claim that is controversial but not absurd invites evaluation rather than dismissal, because the audience perceives that the author may have a real argument.
+target_audiences: Audiences that value substantive argument and are willing to engage with debatable claims.
+best_use_cases: Topics where there is legitimate disagreement and the audience values substantive argument.
+required_inputs:
+  - A specific, surprising claim.
+  - A defensible rationale or evidence.
+  - Awareness of the audience's likely reaction and the claim's controversial nature.
+generation_process: Identify a claim that is surprising but defensible, develop the rationale or evidence, frame it to invite substantive response, distinguish from ragebait.
+structure:
+  - Make a specific, surprising claim.
+  - Provide a defensible rationale or evidence.
+  - Acknowledge the controversial nature where appropriate.
+  - Invite substantive response.
+constraints: >
+  The claim must be defensible; a controversial claim that collapses under scrutiny
+  damages credibility. Defensibility does not require universal agreement. Distinguish
+  this from ragebait: the intent and the substance must support genuine discussion.
+examples:
+  - "A post making a surprising claim about a technology or practice, supported by reasoning."
+  - "A post challenging a common belief with a defensible argument."
+anti_patterns:
+  - Controversial claims without support.
+  - Fishing for outrage without intending discussion.
+  - Claims that are controversial mainly because they are wrong or harmful.
+failure_modes:
+  - Being perceived as seeking outrage rather than insight.
+  - Credibility loss if the claim is indefensible.
+  - Platform or community flagging if the claim violates norms.
+recommended_metrics:
+  - comments (quality of discussion)
+  - shares with commentary
+  - replies
+  - Monitor sentiment and argument quality, not just volume.
+variants:
+  - Evidence-first controversial claim: leading with data.
+  - Question-form controversial claim: framing as a question.
+  - Nuanced controversial claim: challenging a nuance rather than a whole position.
+composable_with:
+  - data_driven_revelation
+  - counterintuitive_insight
+  - debate_trigger
+incompatible_with: tribalism when controversy becomes tribal aggression rather than argument.
+evidence: >
+  theory: prediction error, epistemic curiosity. evidence: mechanism plausible; outcome
+  heavily dependent on claim quality and audience. hypothesis: higher discussion quality
+  and engagement than non-controversial equivalents when the claim is defensible and the
+  audience values argument.
+confidence: Promising
+performance_history: none
+status: Untested in target domain

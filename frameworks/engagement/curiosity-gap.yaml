@@ -1,0 +1,54 @@
+name: Curiosity Gap
+category: engagement
+objective: Create an information gap that the audience feels motivated to close by continuing to consume the content.
+psychological_mechanism: Curiosity and the Zeigarnik effect — an unresolved cognitive tension creates a motivation to complete the pattern. Loewenstein's information-gap theory describes curiosity as arising from a perceived gap between what is known and what is desired to be known.
+target_audiences: Audiences with a genuine knowledge desire. Educational audiences. Any audience that values information and understanding.
+best_use_cases: Educational content, explanatory content, and any context where the audience has a genuine knowledge desire. Works well as a headline or opening element.
+required_inputs:
+  - A known or assumed baseline for the audience.
+  - A specific, bounded gap the audience wants to close.
+  - A resolution the content can deliver.
+generation_process: Establish what is known, introduce a specific gap, promise and deliver the resolution, avoid creating a gap that cannot be closed.
+structure:
+  - Establish what is known or assumed.
+  - Introduce a specific, bounded gap — something the audience realizes it does not know but wants to.
+  - Promise and deliver the resolution within the content (or a reasonable follow-up).
+  - Avoid creating a gap that cannot be closed.
+constraints: >
+  The gap must be genuine and resolvable. The resolution must actually be delivered.
+  Overuse or manipulation of curiosity gaps erodes trust.
+examples:
+  - "A post that opens with a specific question the audience has not considered, then answers it."
+  - "A headline that creates a gap between a common assumption and a non-obvious answer."
+anti_patterns:
+  - Clickbait that promises what is not delivered.
+  - Vague teases that create no actionable gap.
+  - Gaps that are too large or too small for the audience.
+failure_modes:
+  - Frustration when the gap is not closed.
+  - Perception of manipulation.
+  - Diminishing returns as audiences learn to distrust teases.
+recommended_metrics:
+  - view_rate
+  - read_through
+  - completion_rate
+  - saves (if the information is useful)
+  - comments asking for clarification (can indicate genuine curiosity)
+variants:
+  - Question-gap: opening with a question the audience has not asked.
+  - Assumption-gap: revealing that a common assumption is incomplete.
+  - Number-gap: presenting a specific number or finding the audience did not know.
+composable_with:
+  - contrarian
+  - data_driven_revelation
+  - storytelling
+  - counterintuitive_insight
+incompatible_with: none inherently; curiosity gap is a hook-level mechanism that can combine with most frameworks.
+evidence: >
+  theory: Loewenstein (1994) information-gap theory; Zeigarnik effect. evidence:
+  validated for attention capture in many contexts; the mechanism is well-supported.
+  hypothesis: higher view-through and engagement than non-gap equivalents when the
+  gap is genuine and the resolution is delivered.
+confidence: Validated (mechanism); Promising (content application)
+performance_history: none
+status: Untested in target domain

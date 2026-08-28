@@ -1,0 +1,49 @@
+name: Data-Driven Revelation
+category: authority
+objective: Establish authority and generate interest by presenting data that reveals something non-obvious about the audience's domain.
+psychological_mechanism: Evidence authority and surprise. Data that reveals a non-obvious pattern combines credibility (it is evidence, not opinion) with the engagement of discovery. It positions the author as someone who looks at the data and finds meaning.
+target_audiences: Audiences in domains where data is available and valued. Audiences that respect empirical findings. Particularly effective when the data reveals something the audience did not already know.
+best_use_cases: Domains where data is available and valued and the audience respects empirical findings. Effective when the data reveals something the audience did not already know.
+required_inputs:
+  - A data source or dataset relevant to the audience's domain.
+  - A non-obvious finding or pattern extracted from the data.
+  - Supporting data and method enough to be credible.
+  - Connection of the finding to implications.
+generation_process: Identify a relevant data source, extract a non-obvious finding, present the finding with supporting data and method enough to be credible, connect the finding to implications.
+structure:
+  - Identify a data source or dataset relevant to the audience's domain.
+  - Extract a non-obvious finding or pattern.
+  - Present the finding with the supporting data and method enough to be credible.
+  - Connect the finding to implications.
+constraints: The data and method must be accurately represented. The finding must be non-obvious and real, not a spurious pattern presented as insight. Data quality and interpretation quality are the authority determinants.
+examples:
+  - "A post presenting data that reveals a non-obvious pattern about a tool, practice, or trend in the audience's domain."
+  - "An analysis of a dataset that surfaces a finding the audience had not considered."
+anti_patterns:
+  - Cherry-picked data.
+  - Spurious correlations presented as insight.
+  - Data without context or with misleading method.
+failure_modes:
+  - Credibility loss if the data or interpretation is wrong.
+  - Audience skepticism if the finding is trivial or cherry-picked.
+  - Authority damage if data claims are later contradicted.
+recommended_metrics:
+  - saves
+  - shares
+  - comments
+  - profile_visits
+variants:
+  - Exploratory data revelation: surfacing a pattern through exploration.
+  - Counterintuitive data finding: data that contradicts common expectation.
+  - Benchmark data revelation: data comparing options or trends.
+composable_with:
+  - original_insight
+  - research_breakdown
+  - counterintuitive_insight
+  - visualization
+  - technical_analysis
+incompatible_with: none inherently; data-driven revelation is a content type that can combine with supporting frameworks
+evidence: "theory: Evidence authority, surprise and attention, data-driven credibility. evidence: Validated for authority and interest when the data and interpretation are sound; mechanism is strong. hypothesis: Effective when the data is real, the finding is non-obvious, and the interpretation is sound; risk is in data quality and interpretation."
+confidence: Validated
+performance_history: none
+status: Untested

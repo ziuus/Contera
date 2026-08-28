@@ -1,0 +1,48 @@
+name: Objection → Rebuttal
+category: conversion
+objective: Pre-emptively address the audience's likely objections, reducing the cognitive and emotional barriers to commitment.
+psychological_mechanism: Pre-emptive counterargument and trust. Addressing objections before they become blockers reduces resistance and signals that the author understands the audience's perspective and is not avoiding the hard questions. This can increase trust and reduce the audience's internal debate. Inoculation theory suggests pre-emptive refutation can build resistance to counterarguments.
+target_audiences: High-consideration decision audiences. Skeptical audiences. Technical and evidence-aware audiences who have specific objections. Any context where known objections are barriers to conversion.
+best_use_cases: High-consideration decisions. Skeptical audiences. Technical and evidence-aware audiences. Contexts where known objections are barriers to conversion.
+required_inputs:
+  - Identification of the audience's real objections, not invented ones.
+  - Credible rebuttals for each objection.
+  - Understanding of which objections are actual barriers.
+generation_process: Identify the audience's likely objections through research, prior interaction, or domain knowledge; prioritize the objections that are actual barriers; address each with honest, substantive reasoning or evidence; represent the objection fairly; avoid raising objections the audience had not considered unless they are significant.
+structure:
+  - Identify the most likely or most important objections the audience holds.
+  - Address each objection directly and fairly.
+  - Provide reasoning, evidence, or framing that resolves or reframes the objection.
+  - Do not invent objections or straw-man them.
+constraints: The objections addressed must be real and relevant. Rebuttals must be honest and substantive; weak rebuttals increase skepticism. Do not overload with objections that are not actually barriers.
+examples:
+  - A post addressing the most common reasons an audience hesitates to adopt a practice or tool.
+  - A conversion piece that names the audience's top objections and answers each.
+anti_patterns:
+  - Inventing objections.
+  - Straw-manning the audience's view.
+  - Overloading with objections that create doubt rather than resolving it.
+failure_modes:
+  - Raising objections the audience had not considered, creating new doubts.
+  - Weak rebuttals that increase skepticism.
+  - Perceived as evasive if the objections addressed are not the real ones.
+recommended_metrics:
+  - reply_rate
+  - dms
+  - leads
+  - signups
+  - conversion_rate
+variants:
+  - FAQ-style: multiple objections addressed in sequence.
+  - Single high-stakes objection: one major objection addressed in depth.
+  - Embedded objection handling: objections addressed within another framework.
+composable_with:
+  - pas
+  - risk_reversal
+  - pain_proof_solution
+  - social_proof
+incompatible_with: none inherently; objection handling is a persuasive tactic that can embed in many frameworks
+evidence: "theory: Pre-emptive counterargument, inoculation theory (McGuire, 1960s), trust through transparency. evidence: Validated in persuasion and sales contexts; mechanism is sound. hypothesis: Effective when the objections are real and the rebuttals are strong; weak rebuttals can backfire."
+confidence: Validated
+performance_history: none
+status: Untested in target domain

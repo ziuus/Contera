@@ -1,0 +1,54 @@
+name: Myth Busting
+category: authority
+objective: Establish authority by identifying and correcting a widely repeated but incorrect claim in the audience's domain.
+psychological_mechanism: Expertise correction and relief. Correcting a myth demonstrates that the author knows the domain accurately and can distinguish truth from common error. The audience gains relief from a corrected misunderstanding and increased trust in the author's accuracy. Correction of shared error signals expertise.
+target_audiences: Domains with common misconceptions. Technical or scientific areas where errors propagate. Audiences that value accuracy. Contexts where misinformation is common.
+best_use_cases: Domains with common misconceptions, technical or scientific areas where errors propagate, contexts where accuracy is valued.
+required_inputs:
+  - A specific, widely held but incorrect claim.
+  - Evidence or reasoning showing why it is incorrect.
+  - An explanation of what is correct instead.
+  - A focused and respectful framing.
+generation_process: Identify a widely held but incorrect claim, explain why it is incorrect with evidence or reasoning, explain what is correct instead, keep the correction focused and respectful.
+structure:
+  - Identify a specific, widely held but incorrect claim.
+  - Explain why it is incorrect with evidence or reasoning.
+  - Explain what is correct instead.
+  - Keep the correction focused and respectful.
+constraints: >
+  The myth must be genuinely widespread and genuinely incorrect. The correction
+  must be accurate and supported. Avoid manufacturing myths or straw-manning.
+examples:
+  - "Correcting a common technical misconception that propagates in the audience's domain."
+  - "Addressing a widely repeated but inaccurate claim about a tool, practice, or concept."
+anti_patterns:
+  - Attacking a claim no one actually holds.
+  - Incorrect corrections.
+  - Condescending tone that triggers resistance.
+failure_modes:
+  - Credibility loss if the correction is wrong.
+  - Audience resistance if the tone is condescending.
+  - Skepticism if the myth is not actually held.
+recommended_metrics:
+  - saves
+  - shares
+  - comments
+  - profile_visits
+variants:
+  - Direct myth busting: naming the myth and correcting it.
+  - Evidence-based myth busting: correcting with data or research.
+  - Nuanced correction: correcting a myth while acknowledging why it persists.
+composable_with:
+  - data_driven_revelation
+  - research_breakdown
+  - counterintuitive_insight
+  - technical_analysis
+incompatible_with: none inherently; myth busting is a content type
+evidence: >
+  theory: Correction and relief, expertise through accuracy, misconception correction.
+  evidence: Validated for authority when corrections are accurate; mechanism is sound.
+  hypothesis: Effective when the myth is genuinely held and the correction is accurate;
+  accuracy and fair targeting are the constraints.
+confidence: Validated
+performance_history: none
+status: Untested

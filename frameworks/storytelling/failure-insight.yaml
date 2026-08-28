@@ -1,0 +1,55 @@
+name: Failure → Insight
+category: storytelling
+objective: Use a failure narrative to build engagement, trust, and insight simultaneously, positioning the author as experienced and reflective.
+psychological_mechanism: Vulnerability and learning signal combined with narrative engagement. A failure story captures attention through its stakes and conflict, builds trust through honesty, and delivers insight through the analysis of what went wrong and what was learned. The failure arc creates engagement; the insight creates value.
+target_audiences: Audiences that value trust and honesty. Audiences that value learning from real experience. Contexts where a failure narrative carries a useful lesson.
+best_use_cases: Trust-building, expertise positioning, any context where a failure narrative carries a useful lesson.
+required_inputs:
+  - A real failure described clearly.
+  - A narrative toward the realization or turning point.
+  - Depth and honesty in analyzing what went wrong.
+  - A genuine insight or lesson connected to the audience.
+generation_process: Describe a specific failure clearly, build the narrative toward the realization or turning point, analyze what went wrong with depth and honesty, extract the insight or lesson connected to the audience.
+structure:
+  - Describe a specific failure clearly.
+  - Build the narrative toward the realization or turning point.
+  - Analyze what went wrong with depth and honesty.
+  - Extract the insight or lesson, connected to the audience.
+constraints: >
+  The failure must be real; fabricated failures destroy trust. The insight must
+  be genuine, not generic. Own failures with accountability; be fair when analyzing
+  others' failures.
+examples:
+  - "A post recounting a specific failure and extracting a genuine lesson the audience can apply."
+  - "A failure narrative that reveals a non-obvious insight about why something went wrong."
+anti_patterns:
+  - Failure stories without real insight.
+  - Blame-shifting within a failure story.
+  - Repeated failure storytelling that becomes a persona rather than learning.
+failure_modes:
+  - Trust loss if the failure is perceived as staged.
+  - Audience disengagement if the insight is shallow.
+  - Overuse: failure stories lose impact if every piece is a failure story.
+recommended_metrics:
+  - comments
+  - shares
+  - saves
+  - profile_visits
+variants:
+  - Personal failure to insight: the author's own failure and learning.
+  - Observed failure to insight: a failure the author witnessed or analyzed.
+  - Technical failure to insight: a technical failure with a technical lesson.
+composable_with:
+  - story_lesson
+  - technical_analysis
+  - data_driven_revelation
+  - original_insight
+incompatible_with: none inherently; failure to insight is a content type
+evidence: >
+  theory: Vulnerability and trust, narrative engagement, learning from failure,
+  authenticity signal. evidence: Promising for trust and engagement when done honestly;
+  mechanism is sound. hypothesis: Effective when the failure is real and the insight
+  is genuine; honesty and insight quality are the constraints.
+confidence: Promising
+performance_history: none
+status: Untested in target domain

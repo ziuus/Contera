@@ -1,0 +1,48 @@
+name: Framework Explanation
+category: authority
+objective: Establish authority by articulating a coherent framework that helps the audience understand, organize, or act in their domain.
+psychological_mechanism: Expertise structuring and cognitive utility. A well-constructed framework demonstrates that the author understands the domain at a structural level and can organize complexity into something usable. It provides value (a way of thinking) and signals depth. Structured understanding is a strong depth signal.
+target_audiences: Audiences that benefit from a structured way of thinking. Expertise positioning audiences. Educational contexts where a framework adds clarity.
+best_use_cases: Expertise positioning, educational content, contexts where the audience benefits from a structured way of thinking.
+required_inputs:
+  - A domain problem that benefits from structure.
+  - A coherent framework with elements, relationships, and logic.
+  - An example or application showing how to use the framework.
+  - Honest acknowledgment of what the framework does and does not cover.
+generation_process: Identify a domain problem that benefits from structure, articulate the framework's elements and logic, show how to use it with an example, acknowledge scope and limitations.
+structure:
+  - Identify a domain problem that benefits from structure.
+  - Articulate the framework's elements, relationships, and logic.
+  - Show how to use the framework with an example or application.
+  - Acknowledge what the framework does and does not cover.
+constraints: The framework should be genuinely useful, not a contrived acronym or trivial categorization. It should be coherent and internally consistent. Acknowledging scope limitations is part of credibility.
+examples:
+  - "A post proposing a framework for thinking about a class of problems in the audience's domain, with an example of how to use it."
+  - "A framework that organizes a complex area into tractable components."
+anti_patterns:
+  - Trivial frameworks dressed as depth.
+  - Frameworks that are incoherent or unfalsifiable.
+  - Frameworks presented as complete when they are partial.
+failure_modes:
+  - Skepticism if the framework is shallow.
+  - Credibility loss if the framework is inconsistent.
+  - Audience fatigue if every author has a "framework" that adds little.
+recommended_metrics:
+  - saves
+  - shares
+  - comments
+  - profile_visits
+variants:
+  - Mental model framework: a lens for thinking about a domain.
+  - Decision framework: a structure for making decisions in the domain.
+  - Taxonomy framework: an organized classification of a domain.
+composable_with:
+  - original_insight
+  - research_breakdown
+  - data_driven_revelation
+  - storytelling
+incompatible_with: none inherently; framework explanation is a content type
+evidence: "theory: Expertise structuring, cognitive utility, schema provision, depth signaling. evidence: Promising for authority when the framework is genuinely useful; mechanism is sound. hypothesis: Effective when the framework is genuinely useful and coherent; shallow or contrived frameworks damage authority."
+confidence: Promising
+performance_history: none
+status: Untested

@@ -1,0 +1,50 @@
+name: Social Proof
+category: conversion
+objective: Increase the audience's willingness to act by showing that relevant others have already acted or approved.
+psychological_mechanism: Conformity and informational social influence. People look to the behavior and approval of others, especially relevant others, to guide their own decisions, particularly under uncertainty. Social proof reduces perceived risk by showing that others have already made the decision safely.
+target_audiences: Audiences where uncertainty or skepticism is a barrier. Audiences that compare their decisions to peers. B2B audiences where peer adoption matters. Any audience that values what relevant others think.
+best_use_cases: Conversion. Trust-building. Any context where uncertainty or skepticism is a barrier and relevant others have positively evaluated the option. Effective for B2B audiences where peer adoption matters.
+required_inputs:
+  - Identification of the relevant reference group for the audience.
+  - Genuine proof of adoption, approval, or benefit from that group.
+  - Relevance of the proof to the audience's decision context.
+generation_process: Identify the reference group the audience respects, gather genuine proof from that group, present the proof in a way that is relevant to the audience's decision, connect the proof to the specific offer or claim.
+structure:
+  - Identify the relevant reference group for the audience.
+  - Present evidence that the group has adopted, approved, or benefited (testimonials, usage numbers, endorsements, case results).
+  - Make the proof relevant to the audience's decision context.
+  - Avoid generic or irrelevant social proof.
+constraints: The proof must be from a group the audience considers relevant. The proof must be genuine. Social proof adds credibility but does not replace a real value proposition.
+examples:
+  - A post citing adoption by respected teams or organizations in the audience's domain.
+  - A testimonial from a recognized peer that addresses the audience's specific concern.
+anti_patterns:
+  - Irrelevant or generic testimonials.
+  - Inflated or fabricated proof.
+  - Social proof that the audience does not respect.
+failure_modes:
+  - Skepticism if the proof is weak or irrelevant.
+  - Backlash if proof is perceived as fabricated.
+  - Limited effect if the audience does not value the reference group.
+recommended_metrics:
+  - click_through_rate
+  - replies
+  - dms
+  - leads
+  - signups
+  - conversion_rate
+variants:
+  - Peer testimonial: specific person from the relevant group.
+  - Usage statistics: numbers from the relevant group.
+  - Endorsement: approval from a respected entity in the group.
+  - Case-based social proof: a case from the group.
+composable_with:
+  - case_study
+  - pain_proof_solution
+  - risk_reversal
+  - objection_rebuttal
+incompatible_with: none inherently; social proof is a persuasive layer that can combine with many frameworks
+evidence: "theory: Informational social influence (Deutsch & Gerard, 1955), conformity (Asch, 1956), Cialdini's social proof principle (1984). evidence: Strongly validated in psychology and marketing; mechanism is robust. hypothesis: Effective when the proof is from a relevant group and is genuine; relevance and genuineness are the constraints."
+confidence: Strongly Validated
+performance_history: none
+status: Untested in target domain

@@ -1,0 +1,51 @@
+name: Transformation
+category: storytelling
+objective: Show a meaningful change from one state to another, creating a narrative of progress that is emotionally compelling and concretely illustrative of value or growth.
+psychological_mechanism: Narrative arc and outcome visualization, plus identity and hope. A transformation story has a clear before and after with a journey in between, which is emotionally engaging and makes the value of the change tangible. Outcome visualization makes the after state feel attainable and emotionally rewarding.
+target_audiences: Audiences that can recognize the before state. Audiences for whom the after state is desirable. Audiences that value concrete demonstration of value or change. Audiences that respond to progress narratives.
+best_use_cases: Personal or organizational change stories, product or methodology results, contexts where showing progress is valuable, any context where transformation is the core message.
+required_inputs:
+  - A recognizable starting state for the audience.
+  - A desirable transformed state that is credible and relevant.
+  - A believable journey (the work, challenges, learning, or intervention).
+  - Authenticity and relevance of the transformation.
+generation_process: Establish the starting state concretely, describe the journey, show the transformed state with specificity, draw out what made the transformation possible, connect to the audience.
+structure:
+  - Establish the starting state concretely.
+  - Describe the journey: the work, challenges, learning, or intervention.
+  - Show the transformed state with specificity.
+  - Draw out what made the transformation possible and what the audience can learn.
+constraints: >
+  The transformation must be real or credibly framed. The journey should be honest
+  about the work or difficulty; effortless transformation is unconvincing. The
+  transformation should be relevant and not exaggerated.
+examples:
+  - "A personal or team transformation story showing a concrete change and what enabled it."
+  - "A product or methodology transformation showing the before and after state."
+anti_patterns:
+  - Exaggerated or effortless transformation.
+  - Transformation without a believable journey.
+  - Transformations that misrepresent the likelihood or effort.
+failure_modes:
+  - Skepticism if the transformation is exaggerated.
+  - Audience disengagement if the starting state is not relatable.
+  - Trust loss if the transformation is perceived as misleading.
+recommended_metrics:
+  - comments
+  - shares
+  - saves
+  - profile_visits
+variants:
+  - Personal transformation: an individual's change.
+  - Team or organizational transformation: a group's change.
+  - Product or system transformation: a result or system's change.
+composable_with: before_after, story_lesson, case_study, demonstration, data_driven_revelation
+incompatible_with: none inherently; transformation is a content type
+evidence: >
+  theory: Narrative arc, outcome visualization, hope and inspiration, identity
+  and change. evidence: Validated for engagement and illustration; mechanism is
+  strong. hypothesis: Effective when the transformation is credible and relevant;
+  credibility of the transformation is the key constraint.
+confidence: Validated
+performance_history: none
+status: Untested in target domain

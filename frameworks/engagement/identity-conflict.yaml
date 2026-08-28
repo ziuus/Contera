@@ -1,0 +1,52 @@
+name: Identity Conflict
+category: engagement
+objective: Surface a tension between the audience's identity and a current behavior, belief, or assumption, creating motivation to resolve the tension.
+psychological_mechanism: Identity reinforcement and identity threat. People act to maintain coherence with their self-concept. When content reveals a gap between identity and behavior, the audience may engage to resolve the inconsistency.
+target_audiences: Audiences with strong professional or value identities where there is a recognizable gap between aspiration and practice.
+best_use_cases: Audiences with strong professional or value identities (developers, founders, designers, ethicists) where there is a recognizable gap between aspiration and practice.
+required_inputs:
+  - A clear understanding of the audience's aspirational identity.
+  - A specific tension between that identity and a current behavior or assumption.
+  - A constructive resolution path.
+generation_process: Identify the audience's aspirational identity, find the tension between identity and behavior, frame the tension specifically and respectfully, offer a resolution path.
+structure:
+  - Invoke the audience's aspirational identity or stated value.
+  - Present a specific tension between that identity and a common behavior or assumption.
+  - Offer a resolution path (change, reframe, or deeper understanding).
+  - Keep the tension specific and respectful rather than accusatory.
+constraints: >
+  The identity invoked should be one the audience actually claims or aspires to.
+  The tension must be real, not manufactured. Avoid shaming; identity conflict
+  framed as attack triggers defensiveness, not engagement.
+examples:
+  - "A post pointing out the gap between developers who value clean code and their own messy production code."
+  - "A post about the gap between founders who value focus and their actual context-switching."
+anti_patterns:
+  - Guilt-tripping.
+  - Identity attack without a constructive resolution.
+  - Tapping an identity the audience does not actually hold.
+failure_modes:
+  - Backlash from perceived moralizing.
+  - Audience disidentification from the creator if the framing feels hostile.
+  - Overshooting: the tension is too threatening and the audience disengages rather than engages.
+recommended_metrics:
+  - comments (self-reflection, admission, debate)
+  - shares (if identity-resonant)
+  - profile_visits from identity-aligned audience
+variants:
+  - Self-directed identity conflict: the author includes themselves in the tension.
+  - Observation-directed identity conflict: the author observes the tension in the audience.
+  - Aspirational identity conflict: tension between who the audience wants to be and what they do.
+composable_with:
+  - contrarian
+  - original_insight
+  - storytelling
+incompatible_with: tribalism when identity conflict becomes identity attack on a group rather than on a belief-behavior gap
+evidence: >
+  theory: social identity theory (Tajfel & Turner), identity-based motivation.
+  evidence: mechanism well-supported; execution sensitivity high. hypothesis:
+  strong engagement when the identity is real and the tension is constructive,
+  backlash when perceived as shaming or hostile.
+confidence: Promising
+performance_history: none
+status: Untested

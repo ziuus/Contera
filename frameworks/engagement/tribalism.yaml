@@ -1,0 +1,50 @@
+name: Tribalism
+category: engagement
+objective: Activate in-group/out-group dynamics to drive engagement from the in-group and reaction from the out-group.
+psychological_mechanism: Social identity theory. People derive part of their identity from group membership and respond strongly to perceived group threats, boundary affirmations, and out-group challenges.
+target_audiences: Audiences with salient group identities (technology choices, methodologies, philosophies, professional communities).
+best_use_cases: Contexts where group identity is already salient and the objective is discussion or visibility, with awareness of the risks.
+required_inputs:
+  - A recognizable group boundary (values, craft, technology choice, philosophy).
+  - A situation that affirms the in-group or challenges it (or challenges the out-group).
+  - Awareness of the risks and the form of engagement likely to result.
+generation_process: Identify the group boundary, find a situation that activates it, present it in a way that affirms or challenges the group, evaluate whether the engagement driven is the engagement wanted.
+structure:
+  - Define or invoke a recognizable group boundary.
+  - Present a situation that affirms the in-group or challenges it (or challenges the out-group).
+  - Make the stakes feel relevant to group identity.
+constraints: >
+  Tribalism is high-risk. It can drive engagement but can also damage community,
+  brand, and long-term trust. The group boundary should be authentic, not
+  contrived. Consider whether the engagement driven is the engagement wanted.
+examples:
+  - "A post affirming a specific technical community's values against a perceived outsider critique."
+  - "A post challenging a neighboring group's assumption about a technology choice."
+anti_patterns:
+  - Manufactured conflict.
+  - Punching down or targeting vulnerable groups.
+  - Tribalism that alienates the broader audience the creator wants to reach.
+failure_modes:
+  - Polarization without productive discussion.
+  - Brand damage from perceived divisiveness.
+  - Engagement that is hostile rather than constructive.
+recommended_metrics:
+  - comments, shares, reactions — but evaluated for quality and sentiment, not just volume.
+  - Distinguish constructive in-group engagement from hostile out-group reaction.
+variants:
+  - In-group affirmation: celebrating what the group values.
+  - Out-group challenge: challenging a neighboring group's assumption.
+  - Boundary defense: responding to a perceived threat to the group.
+composable_with:
+  - controversial_claim
+  - debate_trigger
+incompatible_with: identity_conflict when tribalism becomes defensive identity protection rather than productive tension
+evidence: >
+  theory: social identity theory (Tajfel & Turner), minimal group paradigm.
+  evidence: mechanism strongly validated in psychology; direct evidence in target
+  domain: none yet; general social media engagement research shows ingroup/outgroup
+  content drives reactions but often negative. hypothesis: high engagement volume
+  but risk of hostile or undesirable engagement form.
+confidence: Weak Evidence
+performance_history: none
+status: Untested; high-risk, use with caution

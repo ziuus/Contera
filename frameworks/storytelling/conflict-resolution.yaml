@@ -1,0 +1,52 @@
+name: Conflict → Resolution
+category: storytelling
+objective: Capture attention and emotional engagement through a conflict, then resolve it in a way that delivers satisfaction, insight, or value.
+psychological_mechanism: Narrative tension and resolution. Conflict creates tension that demands resolution; resolving the conflict delivers satisfaction and creates a memorable arc. The resolution can carry insight, value, or emotional payoff. Tension and release create narrative engagement.
+target_audiences: Audiences that respond to narrative arcs. Audiences that value emotional engagement and resolution. Contexts where a conflict can be constructed authentically.
+best_use_cases: Narrative content, storytelling for engagement or insight, contexts where a conflict-resolution arc carries value, any context where tension and resolution are authentic.
+required_inputs:
+  - A specific, real or credibly framed conflict.
+  - A build of tension toward a turning point.
+  - A resolution that is satisfying and meaningful.
+  - Connection of the resolution to an insight or takeaway.
+generation_process: Establish a specific conflict, build the tension toward a turning point, resolve the conflict meaningfully, connect the resolution to an insight or takeaway.
+structure:
+  - Establish a specific conflict: internal, interpersonal, technical, or situational.
+  - Build the tension toward a turning point.
+  - Resolve the conflict in a way that is satisfying and meaningful.
+  - Connect the resolution to an insight or takeaway.
+constraints: >
+  The conflict must be real or credibly framed. The resolution must be meaningful,
+  not arbitrary. Avoid manufactured conflict that reads as manipulative. The resolution
+  should be earned, not imposed.
+examples:
+  - "A narrative about a specific conflict, the tension it created, and how it was resolved, with a takeaway."
+  - "A technical conflict (e.g., a problem, a debate, a design challenge) and its resolution with insight."
+anti_patterns:
+  - Manufactured or shallow conflict.
+  - Resolution that is unsatisfying or unearned.
+  - Conflict without real resolution.
+failure_modes:
+  - Audience frustration if the conflict is not resolved.
+  - Perceived manipulation if the conflict is manufactured.
+  - Lost value if the resolution is weak.
+recommended_metrics:
+  - comments
+  - shares
+  - saves
+  - read_through
+variants:
+  - Internal conflict to resolution: a conflict within the narrator or protagonist.
+  - External conflict to resolution: a conflict with an external force or party.
+  - Technical conflict to resolution: a technical problem or design challenge and its resolution.
+composable_with: story_lesson, failure_insight, transformation, debate_trigger
+incompatible_with: none inherently; conflict to resolution is a content type
+evidence: >
+  theory: Narrative tension, resolution and satisfaction, dramatic structure,
+  tension and release. evidence: Validated for narrative engagement; mechanism
+  is strong. hypothesis: Effective when the conflict and resolution are authentic
+  and the resolution is meaningful; manufactured conflict and weak resolution undermine
+  effectiveness.
+confidence: Validated
+performance_history: none
+status: Untested in target domain

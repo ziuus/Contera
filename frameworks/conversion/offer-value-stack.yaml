@@ -1,0 +1,45 @@
+name: Offer / Value Stack
+category: conversion
+objective: Increase perceived value and reduce friction by clearly stacking the elements of what is offered and their individual and combined value.
+psychological_mechanism: Perceived value accumulation and price anchoring. Presenting multiple value elements in a clear stack increases the perceived total value relative to the cost or effort, and makes the offer feel more complete and less risky. Anchoring on the accumulated value can shift the audience's evaluation. Value stacking leverages the accumulation effect.
+target_audiences: Audiences evaluating an offer with multiple value components. Audiences where perceived value is a conversion driver. Offer, product, and service audiences.
+best_use_cases: Offers, service or product pages, lead magnets with multiple components, any context where perceived value is a conversion driver. Effective when the offer has multiple genuine value components.
+required_inputs:
+  - A set of genuine value components in the offer.
+  - Understanding of the audience's value perception.
+  - A coherent stack where each element adds real value.
+generation_process: Identify the genuine value components of the offer, articulate each component's value clearly, present the stack in a way that makes the combined value clear, anchor the cost or effort against the accumulated value, make the next step clear and the offer feel complete and low-friction.
+structure:
+  - List the components of what is offered, each with its value.
+  - Make the individual and combined value clear.
+  - Anchor the cost or effort against the accumulated value.
+  - Make the next step clear and the offer feel complete.
+constraints: Each value element must be real. The stack should be coherent, not padded with marginal items. Avoid stacking that feels like padding or manipulation.
+examples:
+  - A lead magnet or product page listing the included components with their individual values, then presenting the package.
+  - A service offer stacking deliverables and their value before presenting the price.
+anti_patterns:
+  - Inflated or fake value elements.
+  - Stacking marginal items to fake value.
+  - Stacks that confuse rather than clarify.
+failure_modes:
+  - Perceived as manipulative if padding is evident.
+  - Value skepticism if elements are not credible.
+  - Conversion limited if the underlying offer is weak despite the stack.
+recommended_metrics:
+  - click_through_rate
+  - replies
+  - dms
+  - leads
+  - signups
+  - conversion_rate
+variants:
+  - Tiered stack (basic, standard, premium).
+  - Component stack (list of included elements).
+  - Value-anchor stack (stack value first, then present cost).
+composable_with: risk_reversal, social_proof, roi_argument, pain_proof_solution, case_study
+incompatible_with: none inherently; value stacking is an offer presentation structure
+evidence: "theory: Perceived value, price anchoring, bundling effects, accumulation and combination effects. evidence: Validated in offer and sales contexts; mechanism is sound; genuineness and coherence of value elements are the constraints. hypothesis: Effective when value elements are genuine and the stack is coherent; padding and confusion undermine effectiveness."
+confidence: Validated
+performance_history: none
+status: Untested in target domain

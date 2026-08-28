@@ -1,0 +1,51 @@
+name: Pattern Interruption
+category: engagement
+objective: Break the audience's expected pattern of content consumption to capture attention and create a moment of re-orientation.
+psychological_mechanism: Habituation and orienting response. When a familiar pattern is interrupted, attention is involuntarily drawn to the deviation. The orienting response creates an opportunity to then direct attention.
+target_audiences: Audiences habituated to a common format, in crowded feeds, where the first seconds or lines determine whether the rest is consumed.
+best_use_cases: Crowded feeds, audiences habituated to a common format, openings where the first seconds or lines determine whether the rest is consumed.
+required_inputs:
+  - An understanding of the expected pattern in the context (format, tone, opening, visual).
+  - A deliberate deviation that is calibrated to the audience's tolerance for unexpectedness.
+  - Substance to deliver after the interruption.
+generation_process: Identify the expected pattern, design a deviation at the point of expected sameness, ensure the deviation is followed by substantive content.
+structure:
+  - Identify the expected pattern in the context.
+  - Introduce a deliberate deviation at the point of expected sameness.
+  - Use the captured attention to deliver substantive content, not merely the interruption.
+constraints: >
+  The interruption must be followed by substance; an interruption with nothing
+  behind it reads as a gimmick. The deviation should be calibrated to the
+  audience's tolerance for unexpectedness. Platform norms matter.
+examples:
+  - "A post that begins with an unexpected format or opening line that breaks the expected scroll pattern."
+  - "A visual that contradicts the expected caption or genre convention."
+anti_patterns:
+  - Interruption without substance.
+  - Disruption that confuses rather than interests.
+  - Overuse: repeated interruptions become the new pattern.
+failure_modes:
+  - Perceived as shallow or gimmicky.
+  - Audience confusion if the interruption breaks comprehension.
+  - Rapid habituation if used too often.
+recommended_metrics:
+  - view_rate
+  - scroll_stop_rate
+  - read_through
+  - completion_rate
+variants:
+  - Visual pattern interruption: unexpected visual at the opening.
+  - Structural pattern interruption: unexpected structure or sequence.
+  - Tonal pattern interruption: unexpected tone in a familiar context.
+composable_with:
+  - any framework that needs an attention-opening boost
+  - visual_contradiction (as a form of pattern interruption)
+incompatible_with: none inherently; it is a delivery-level mechanism.
+evidence: >
+  theory: orienting response (Sokolov), habituation. evidence: mechanism supported;
+  execution and context sensitivity high. hypothesis: higher attention capture than
+  expected-pattern equivalents, especially in crowded feeds, when the interruption
+  is followed by substance.
+confidence: Promising
+performance_history: none
+status: Untested in target domain

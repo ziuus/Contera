@@ -1,0 +1,53 @@
+name: Contrarian
+category: engagement
+objective: Challenge a widely held assumption within the target audience's domain.
+psychological_mechanism: Cognitive dissonance combined with prediction error. When a belief the audience holds is challenged, the tension between the challenge and the existing mental model creates motivation to resolve it through engagement, evaluation, or defense.
+target_audiences: Audiences with established beliefs or consensus in their domain who value critical thinking.
+best_use_cases: Domains with strong consensus that is worth re-examining. Audiences that value critical thinking and substantive disagreement.
+required_inputs:
+  - A genuinely held assumption in the audience.
+  - A specific, defensible counter-position.
+  - Supporting reasoning or evidence.
+  - Awareness of the audience's likely reaction.
+generation_process: Identify the assumption, develop the counter-position, support it with reasoning or evidence, frame it evaluatively rather than adversarially.
+structure:
+  - Identify a genuinely held assumption.
+  - Present a specific, defensible counter-position.
+  - Support the counter-position with reasoning or evidence.
+  - Keep the frame evaluative rather than adversarial where possible.
+constraints: >
+  The challenged assumption must be real, not a straw man. The counter-position
+  must be defensible. Avoid controversy for its own sake.
+examples:
+  - "Challenging the assumption that microservices are always superior to monoliths for early-stage products."
+  - "Challenging the assumption that certain best practices are universally applicable."
+anti_patterns:
+  - Attacking a position no one actually holds.
+  - Contrarianism that is indefensible.
+  - Contrarianism that is more inflammatory than insightful.
+failure_modes:
+  - Audience dismisses the challenge as noise.
+  - Credibility damage if the counter-position is wrong.
+  - Community backlash if the challenge touches identity-bound beliefs without preparation.
+recommended_metrics:
+  - comments
+  - shares
+  - saves
+  - profile_visits
+variants:
+  - Soft contrarian: questioning a nuance rather than the whole position.
+  - Evidence-first contrarian: leading with data rather than assertion.
+  - Question-contrarian: framing as a question rather than a counterclaim.
+composable_with:
+  - curiosity_gap
+  - counterintuitive_insight
+  - data_driven_revelation
+incompatible_with: tribalism when used to attack identity-bound group beliefs destructively
+evidence: >
+  theory: Cognitive dissonance (Festinger, 1957), prediction error in learning
+  systems. evidence: Observed in marketing and social media; mechanism plausible
+  but context-dependent. hypothesis: Higher engagement than non-contrarian equivalents
+  when the assumption is genuinely held and the counter-position is defensible.
+confidence: Promising
+performance_history: none
+status: Untested

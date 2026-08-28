@@ -1,0 +1,43 @@
+name: Case Study
+category: conversion
+objective: Demonstrate the value or effectiveness of a solution, approach, or insight through a specific, detailed example.
+psychological_mechanism: Social proof, narrative transportation, and concreteness. A case study provides a concrete, specific instance that the audience can evaluate, which is often more persuasive than abstract claims. It combines evidence with narrative, making the claim both credible and accessible.
+target_audiences: B2B, professional audiences, evidence-aware audiences, any context where proof by example is persuasive.
+best_use_cases: B2B, professional audiences, evidence-aware audiences, any context where proof by example is persuasive. One of the most broadly effective conversion and authority frameworks.
+required_inputs:
+  - A real case with a recognizable situation, intervention, and results.
+  - Enough detail to be evaluable (context, approach, results, limitations).
+  - Relevance to the audience's situation or decision criteria.
+generation_process: Select a case that is representative or instructive, describe the context concretely, describe the approach in enough detail to be evaluable, present results with specificity and honesty, draw conclusions and connect to the audience, acknowledge scope.
+structure:
+  - Set the context: who, what situation, what challenge.
+  - Describe the approach or intervention in detail enough to be evaluable.
+  - Present the results with specificity.
+  - Draw a conclusion or lesson, and connect to the audience's situation where appropriate.
+constraints: The case must be real and the results accurately reported. Enough detail must be provided for the audience to evaluate the claim. Acknowledge limitations and context where appropriate; overgeneralization damages credibility.
+examples:
+  - A B2B case showing a client's challenge, the intervention, and the measurable outcome.
+  - A technical case study documenting how a team solved a specific problem and what the result was.
+anti_patterns:
+  - Cherry-picked or unrepresentative cases.
+  - Vague results that cannot be evaluated.
+  - Cases that do not reflect the audience's situation.
+failure_modes:
+  - Skepticism if the case is unrepresentative.
+  - Credibility loss if results are inflated.
+  - Limited transferability if the case is too specific to a context the audience does not share.
+recommended_metrics:
+  - engagement (comments, shares, saves)
+  - intent (profile_visits, clicks)
+  - conversion (leads, signups, sales)
+variants:
+  - Problem-solution case study (challenge, approach, result).
+  - Before-after case study (state before, intervention, state after).
+  - Data-grounded case study (quantitative results emphasized).
+  - Narrative case study (story emphasis, results secondary).
+composable_with: before_after, pain_proof_solution, social_proof, storytelling, roi_argument
+incompatible_with: none inherently; case study is a content type that can be structured in multiple ways
+evidence: "theory: Exemplification, social proof, narrative persuasion, concreteness. evidence: Validated widely; mechanism is strong; quality and representativeness of the case are the constraints. hypothesis: Effective when the case is real, detailed, and relevant; credibility and transferability depend on case quality."
+confidence: Validated
+performance_history: none
+status: Untested in target domain

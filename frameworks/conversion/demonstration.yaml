@@ -1,0 +1,43 @@
+name: Demonstration
+category: conversion
+objective: Show rather than tell, allowing the audience to observe the value or effectiveness directly.
+psychological_mechanism: Direct evidence and reduced abstraction. A demonstration reduces the audience's need to trust a claim — they can see the result. It also reduces abstraction, making value concrete and often more emotionally compelling than description. "Show, don't tell" leverages visual and experiential evidence.
+target_audiences: Audiences who value seeing over hearing. Visual or empirical audiences. Product or methodology audiences. Technical audiences who want to see the result.
+best_use_cases: Product value, methodology effectiveness, skill demonstration, any context where showing is more persuasive than telling. Highly effective when the audience is visual or empirical.
+required_inputs:
+  - Something demonstrable (product, process, result, skill).
+  - A setup the audience recognizes.
+  - A result that is clear and relevant to the audience's decision criteria.
+generation_process: Set up the starting state concretely, show the intervention or process in action with enough clarity to follow, show the result clearly with specificity, connect the result to the audience's situation or decision, avoid staging that misrepresents typical experience.
+structure:
+  - Set up the context or starting point.
+  - Show the intervention, process, or product in action.
+  - Show the result with enough specificity to be evaluable.
+  - Connect the result to the audience's situation.
+constraints: The demonstration must be real and the result accurate. The demonstration must be relevant to what the audience cares about. A demonstration that is impressive but irrelevant does not convert.
+examples:
+  - A live or recorded demo of a tool solving a problem the audience cares about.
+  - A before-and-after demonstration showing the effect of a process or change.
+anti_patterns:
+  - Staged or misleading demonstrations.
+  - Demonstrations that do not reflect typical use.
+  - Demonstrations that impress but do not connect to the audience's decision.
+failure_modes:
+  - Skepticism if the demonstration is staged.
+  - Limited transferability if the demo is too narrow.
+  - Conversion failure if the demo does not address the audience's actual decision criteria.
+recommended_metrics:
+  - engagement (comments, shares, saves)
+  - intent (profile_visits, clicks)
+  - conversion (leads, signups, sales)
+variants:
+  - Live demonstration (real-time or near-real-time).
+  - Recorded demonstration (video, screenshots, step-by-step).
+  - Data demonstration (showing the result via data).
+  - Before-after demonstration (showing the change).
+composable_with: before_after, case_study, data_driven_revelation, pain_proof_solution, visual_contradiction
+incompatible_with: none inherently; demonstration is a content type that can combine with many frameworks
+evidence: "theory: Direct evidence, reduction of abstraction, visual persuasion, show-don't-tell. evidence: Validated in product and methodology contexts; mechanism is strong; authenticity and relevance are the constraints. hypothesis: Effective when authentic, relevant, and connected to the audience's decision; staging and narrowness undermine effectiveness."
+confidence: Validated
+performance_history: none
+status: Untested in target domain

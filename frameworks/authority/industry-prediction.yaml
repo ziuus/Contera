@@ -1,0 +1,56 @@
+name: Industry Prediction
+category: authority
+objective: Establish authority by making reasoned predictions about developments in the audience's industry, demonstrating understanding of trajectory and drivers.
+psychological_mechanism: Expertise signaling and anticipation. A well-reasoned industry prediction shows that the author understands the drivers and trajectory of the domain, and can extrapolate. It positions the author as someone worth listening to about the future. Forward-looking judgment signals domain understanding.
+target_audiences: Audiences interested in future developments in their domain. Audiences that value forward-looking analysis. Technology, market, and trend-adjacent audiences.
+best_use_cases: Industry analysis, trend commentary, contexts where the audience values forward-looking understanding. Particularly relevant for technology audiences tracking AI, platform, and tooling trends.
+required_inputs:
+  - A development or trend that is reasonably predictable.
+  - The reasoning and drivers behind the prediction.
+  - Specificity and evaluability where possible.
+  - Acknowledgment of uncertainty and alternative scenarios.
+generation_process: Identify a foreseeable development, present the reasoning and drivers, make the prediction specific and evaluable, acknowledge uncertainty and alternatives.
+structure:
+  - Identify a development or trend that is reasonably predictable.
+  - Present the reasoning and drivers behind the prediction.
+  - Make the prediction specific and evaluable where possible.
+  - Acknowledge uncertainty and alternative scenarios.
+constraints: >
+  The prediction should be grounded in real drivers, not speculation dressed as
+  insight. Acknowledging uncertainty is part of credibility. Track prediction
+  accuracy; repeated poor predictions damage authority.
+examples:
+  - "A reasoned prediction about a technology or market development, with drivers and uncertainty."
+  - "A prediction about a tool, platform, or practice trajectory with supporting reasoning."
+anti_patterns:
+  - Vague predictions.
+  - Predictions without reasoning.
+  - Overconfident predictions that damage credibility.
+failure_modes:
+  - Credibility erosion if predictions repeatedly fail.
+  - Audience skepticism if predictions are generic.
+  - Authority damage if predictions are perceived as attention-seeking.
+recommended_metrics:
+  - comments
+  - shares
+  - profile_visits
+  - follow-up engagement at resolution time
+variants:
+  - Trackable industry prediction: specific enough to verify.
+  - Scenario prediction: multiple possible outcomes with conditions.
+  - Revisited prediction: paired with a plan to evaluate later.
+composable_with:
+  - data_driven_revelation
+  - original_insight
+  - storytelling
+  - curiosity_gap
+  - prediction
+incompatible_with: none inherently; industry prediction is a content type
+evidence: >
+  theory: Expertise signaling, anticipation and reward prediction, trend extrapolation,
+  forward-looking judgment. evidence: Promising for authority when predictions are reasoned
+  and trackable; mechanism is sound. hypothesis: Effective when predictions are reasoned
+  and honest about uncertainty; prediction quality and credibility moderate the effect.
+confidence: Promising
+performance_history: none
+status: Untested

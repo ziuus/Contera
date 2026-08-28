@@ -1,0 +1,56 @@
+name: Failure Analysis
+category: authority
+objective: Establish authority and trust by analyzing a failure with insight into causes and lessons.
+psychological_mechanism: Trust through honesty and demonstrated learning. Analyzing failure honestly signals that the author is willing to examine reality including unpleasant parts, and has learned from it. This builds trust and positions the author as experienced and reflective rather than merely successful on paper. Vulnerability and accountability signal authenticity.
+target_audiences: Audiences that value learning from real experience. Audiences that value honesty and reflection. Contexts where the audience values expertise grounded in real experience.
+best_use_cases: Expertise positioning, trust-building, contexts where the audience values learning from real experience. Particularly effective when the audience faces similar failure modes.
+required_inputs:
+  - A real failure described clearly and accurately.
+  - Depth and honesty in analyzing the causes.
+  - Lessons that are actually useful.
+  - Connection of the lessons to how the audience can avoid or understand similar failures.
+generation_process: Describe the failure clearly and accurately, analyze the causes with depth and honesty, extract lessons that are actually useful, connect the lessons to the audience.
+structure:
+  - Describe the failure clearly and accurately.
+  - Analyze the causes with depth and honesty.
+  - Extract lessons that are actually useful.
+  - Connect the lessons to how the audience can avoid or understand similar failures.
+constraints: >
+  The failure analysis must be honest; spin or blame-shifting destroys the trust
+  benefit. The analysis must go beyond surface causes to real insight. Own failures
+  with accountability; analyzing others' failures requires care and fairness.
+examples:
+  - "A post analyzing a project failure, what went wrong, and what was learned."
+  - "An analysis of a well-known system or approach failure with insight into causes."
+anti_patterns:
+  - Shallow failure storytelling without insight.
+  - Blame-shifting or spin.
+  - Failure theater without real lessons.
+failure_modes:
+  - Trust loss if the analysis is perceived as evasive.
+  - Credibility loss if lessons are shallow.
+  - Audience disengagement if the failure is not relevant.
+recommended_metrics:
+  - comments
+  - shares
+  - saves
+  - profile_visits
+variants:
+  - Personal failure analysis: the author's own failure.
+  - System failure analysis: analysis of a known system or approach failure.
+  - Pattern failure analysis: analysis of a recurring failure pattern.
+composable_with:
+  - storytelling
+  - original_insight
+  - data_driven_revelation
+  - technical_analysis
+  - journey
+incompatible_with: none inherently; failure analysis is a content type
+evidence: >
+  theory: Trust through honesty, learning signal, vulnerability and connection,
+  accountability. evidence: Promising for trust and authority when done honestly;
+  mechanism is sound. hypothesis: Effective when done honestly with real insight;
+  honesty and depth are the constraints.
+confidence: Promising
+performance_history: none
+status: Untested

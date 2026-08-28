@@ -1,0 +1,48 @@
+name: Research Breakdown
+category: authority
+objective: Establish authority by demonstrating the ability to read, understand, and explain relevant research, translating it into usable insight for the audience.
+psychological_mechanism: Expertise transference and cognitive utility. The author demonstrates expertise by engaging with primary research and making it accessible. The audience gains understanding they would not easily get themselves, which builds trust and positions the author as a reliable translator of complex knowledge.
+target_audiences: Technical and scientific domain audiences. Professional audiences. Contexts where the audience values grounded understanding over opinion.
+best_use_cases: Technical and scientific domains, professional audiences, contexts where the audience values grounded understanding over opinion.
+required_inputs:
+  - Relevant and credible research.
+  - Understanding of the research question, method, and findings.
+  - Added value beyond the abstract.
+  - Honest acknowledgment of limitations and scope.
+generation_process: Select relevant and credible research, explain the research question, method, and findings accurately, extract implications for the audience's domain, acknowledge limitations and scope.
+structure:
+  - Select research that is relevant and credible.
+  - Explain the research question, method, and findings accurately.
+  - Extract the implications for the audience's domain.
+  - Acknowledge limitations and scope honestly.
+constraints: Research must be represented accurately; misrepresentation damages authority. Breakdown should add value beyond the abstract; otherwise it is a summary, not a breakdown. Acknowledging limitations is part of authority, not a weakness.
+examples:
+  - "A post explaining a relevant research paper and what it means for the audience's practice."
+  - "A breakdown of a study that translates findings into actionable understanding."
+anti_patterns:
+  - Misrepresenting the research.
+  - Overclaiming what the research supports.
+  - Breakdown without added value.
+failure_modes:
+  - Credibility loss if the research is misrepresented.
+  - Audience skepticism if the breakdown is shallow.
+  - Authority damage if limitations are ignored or later contradicted.
+recommended_metrics:
+  - saves
+  - shares
+  - comments
+  - profile_visits
+variants:
+  - Paper breakdown: explaining a specific research paper.
+  - Study synthesis: synthesizing multiple studies on a question.
+  - Method translation: explaining a research method and its implications.
+composable_with:
+  - data_driven_revelation
+  - original_insight
+  - technical_analysis
+  - framework_explanation
+incompatible_with: none inherently; research breakdown is a content type
+evidence: "theory: Expertise transference, cognitive utility, authority through comprehension and translation. evidence: Validated for authority in technical domains; mechanism is sound. hypothesis: Effective when accurate and adds value beyond the abstract; accuracy and added value are the constraints."
+confidence: Validated
+performance_history: none
+status: Untested

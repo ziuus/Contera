@@ -1,0 +1,56 @@
+name: Contrarian Expertise
+category: authority
+objective: Establish authority by taking a defensible minority position on a domain question, demonstrating that the author's expertise is strong enough to dissent from consensus when warranted.
+psychological_mechanism: Expertise signaling through independent judgment. A defensible contrarian position shows that the author is not merely repeating consensus but has evaluated it and found it lacking in a specific way. This can build authority with audiences that value independent thinking. Independent evaluation signals depth of understanding.
+target_audiences: Audiences that value independent, well-reasoned judgment. Domains where consensus is imperfect. Audiences that respect experts who dissent when warranted.
+best_use_cases: Domains where consensus is imperfect and the audience values independent judgment. Technical audiences where consensus can be wrong or outdated. Thought leadership contexts.
+required_inputs:
+  - A consensus or common position worth challenging.
+  - A defensible counter-position with reasoning and evidence.
+  - Acknowledgment of where the consensus has merit.
+  - Specificity and evaluability of the counter-position.
+generation_process: Identify a consensus worth challenging, develop the defensible counter-position with reasoning and evidence, acknowledge where the consensus has merit, make the counter-position specific and evaluable.
+structure:
+  - Identify a consensus or common position that is worth challenging.
+  - Present the defensible counter-position with reasoning and evidence.
+  - Acknowledge where the consensus has merit to show fair evaluation.
+  - Make the counter-position specific and evaluable.
+constraints: >
+  The counter-position must be defensible; contrarian expertise that is wrong
+  damages authority more than consensus-following. The author should demonstrate
+  understanding of the consensus they challenge. Avoid contrarianism without substance.
+examples:
+  - "A defensible challenge to a widely accepted practice in the audience's domain, with reasoning."
+  - "A minority position on a debated question, supported by evidence and fair evaluation of the consensus."
+anti_patterns:
+  - Contrarian positions that are wrong or indefensible.
+  - Contrarianism without demonstrating understanding of the consensus.
+  - Perpetual contrarianism that reads as contrarianism-for-its-own-sake.
+failure_modes:
+  - Credibility loss if the counter-position is wrong.
+  - Audience skepticism if the contrarianism seems performative.
+  - Polarization if the audience is strongly committed to the consensus.
+recommended_metrics:
+  - comments
+  - shares
+  - profile_visits
+  - saves
+variants:
+  - Evidence-based contrarian expertise: defensible minority position supported by evidence.
+  - Nuanced contrarian expertise: challenging a consensus while acknowledging its merits.
+  - Technical contrarian expertise: a technical minority position evaluated rigorously.
+composable_with:
+  - data_driven_revelation
+  - research_breakdown
+  - original_insight
+  - technical_analysis
+incompatible_with: none inherently; contrarian expertise is a content type
+evidence: >
+  theory: Independent judgment signaling, expertise through evaluation, dissent as
+  depth signal. evidence: Promising for authority with the right audience when the
+  position is defensible; mechanism is plausible. hypothesis: Effective when the
+  position is defensible and the author demonstrates understanding of the consensus;
+  risk is in correctness and defensibility.
+confidence: Promising
+performance_history: none
+status: Untested

@@ -1,0 +1,51 @@
+name: Behind-the-Scenes
+category: storytelling
+objective: Build connection and authenticity by showing the process, context, or reality behind a result, product, or outcome, making the audience feel closer to the work and the creator.
+psychological_mechanism: Authenticity and intimacy. Showing behind-the-scenes process signals openness and builds a sense of access and connection. It can humanize the creator and make results feel more real and attainable. Disclosure and access signal authenticity and build connection.
+target_audiences: Audiences that value authenticity and connection. Building-in-public audiences. Contexts where the audience wants to see the reality behind results.
+best_use_cases: Building in public, product or process storytelling, contexts where authenticity and connection are valuable, any context where behind-the-scenes access adds value.
+required_inputs:
+  - A result, product, or outcome the audience cares about.
+  - Genuine process, context, or reality behind it (the work, the decisions, the mess, the environment).
+  - Honesty about what is shown; selective disclosure can backfire if discovered.
+  - Connection of the behind-the-scenes to something the audience values.
+generation_process: Identify a result the audience cares about, show the genuine process or context behind it, be honest about what is shown, connect the behind-the-scenes to something the audience values.
+structure:
+  - Identify a result, product, or outcome the audience cares about.
+  - Show the process, context, or reality behind it: the work, the decisions, the mess, the environment.
+  - Be honest about what is shown; selective disclosure can backfire.
+  - Connect the behind-the-scenes to something the audience values: learning, realism, access, humanity.
+constraints: >
+  What is shown should be genuine; staged behind-the-scenes destroys the effect.
+  The disclosure should add value, not merely expose for exposure's sake. Consider
+  security, privacy, and confidentiality boundaries.
+examples:
+  - "A post showing the process behind a project, product, or result, including the mess and decisions."
+  - "Behind-the-scenes of a failure or a success, showing the reality behind the outcome."
+anti_patterns:
+  - Staged or performative behind-the-scenes.
+  - Disclosure that breaches confidentiality or security.
+  - Behind-the-scenes without audience value.
+failure_modes:
+  - Trust loss if the behind-the-scenes is perceived as staged.
+  - Over-exposure that harms the creator or others.
+  - Disengagement if the disclosure is not interesting or valuable.
+recommended_metrics:
+  - comments
+  - shares
+  - profile_visits
+  - repeat engagement
+variants:
+  - Process behind-the-scenes: showing how something was made or done.
+  - Failure behind-the-scenes: showing the reality behind a failure.
+  - Work-environment behind-the-scenes: showing the context and environment of the work.
+composable_with: journey, failure_insight, transformation, demonstration, story_lesson
+incompatible_with: none inherently; behind-the-scenes is a content type
+evidence: >
+  theory: Authenticity, intimacy, disclosure and connection, process transparency,
+  access and trust. evidence: Promising for connection and authenticity when genuine;
+  mechanism is sound. hypothesis: Effective when genuine and valuable to the audience;
+  staged or valueless behind-the-scenes undermines effectiveness.
+confidence: Promising
+performance_history: none
+status: Untested in target domain

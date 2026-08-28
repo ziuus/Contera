@@ -1,0 +1,52 @@
+name: Problem → Agitation → Solution (PAS)
+category: conversion
+objective: Move the audience from recognition of a problem to commitment to a solution.
+psychological_mechanism: Problem recognition, emotional amplification, and relief. Identifying a recognized problem creates relevance. Agitating the problem increases motivational tension by showing its consequences, costs, or frustration. Presenting a solution offers relief, creating momentum toward action.
+target_audiences: Audiences with a recognized pain or problem. Audiences where a solution is available and the problem is real. B2B and consumer contexts where problem recognition is feasible.
+best_use_cases: Sales, persuasion, lead generation. Any context where the audience has a recognized pain and a solution is available. One of the most durable conversion frameworks in copywriting.
+required_inputs:
+  - A specific, recognizable problem the target audience experiences.
+  - Understanding of the problem's consequences and emotional weight.
+  - A solution that genuinely addresses the problem.
+  - A clear next step (the ask).
+generation_process: Identify the problem from the audience's perspective, articulate it in the audience's language, agitate by showing costs and stakes without manufacturing suffering, present the solution, make the next step clear.
+structure:
+  - Name a specific problem the audience recognizes.
+  - Agitate: articulate the costs, frustrations, or stakes in a way that deepens recognition.
+  - Present a solution that addresses the problem.
+  - Connect the solution to the audience's desired outcome.
+constraints: The problem must be real and recognizable to the audience. Agitation should amplify a genuine problem, not manufacture suffering. The solution should actually address the problem.
+examples:
+  - A post identifying a common development pain and presenting a solution that reduces it.
+  - A lead-generation piece that names a business problem, agitates its cost, and offers a solution.
+anti_patterns:
+  - Exaggerated or invented problems.
+  - Agitation that feels manipulative rather than empathetic.
+  - Solution that does not fit the problem.
+failure_modes:
+  - Perceived as fear-mongering.
+  - Audience resistance if the problem is not theirs.
+  - Conversion without trust if the solution is oversold.
+recommended_metrics:
+  - click_through_rate
+  - profile_visits
+  - replies
+  - dms
+  - leads
+  - signups
+variants:
+  - Pain → Proof → Solution: adds explicit evidence between pain and solution.
+  - Problem → Agitation → Solution → Risk Reversal: adds risk reduction at the end.
+  - Soft PAS: lighter agitation, more empathetic tone.
+composable_with:
+  - risk_reversal
+  - social_proof
+  - demonstration
+  - objection_rebuttal
+  - before_after
+  - case_study
+incompatible_with: pattern_interruption as the primary structure (PAS is a logical progression, not a disruption); curiosity_gap as the main structure
+evidence: "theory: PAS is a foundational direct-response copywriting framework with strong mechanistic plausibility (problem recognition, tension, relief). evidence: Historically validated in direct response and sales; mechanism is well-understood. hypothesis: Effective when problem-fit and solution-credibility are high; reduced effectiveness when the audience does not recognize the problem."
+confidence: Validated
+performance_history: none
+status: Untested in target domain

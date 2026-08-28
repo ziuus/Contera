@@ -1,0 +1,55 @@
+name: Technical Analysis
+category: authority
+objective: Establish authority through detailed, accurate technical analysis of a system, tool, approach, or phenomenon in the audience's domain.
+psychological_mechanism: Demonstrated expertise and reliability. Technical analysis shows that the author can engage with the substance at a detailed level and produce a correct, useful evaluation. It builds authority through demonstrated competence rather than claimed competence. Correctness and depth signal expertise.
+target_audiences: Technical audiences, tool or platform evaluation audiences, methodology assessment audiences, contexts where correctness matters and the audience can evaluate it. Developers, engineers, and data professionals.
+best_use_cases: Technical audiences, tool or platform evaluation, methodology assessment, contexts where correctness matters and the audience can evaluate it.
+required_inputs:
+  - A clear definition of what is being analyzed and why it matters.
+  - Accurate engagement with the relevant technical elements.
+  - Findings with appropriate depth and evidence.
+  - Conclusions supported by the analysis.
+generation_process: Define what is being analyzed and why it matters, examine the relevant technical elements accurately, present findings with appropriate depth and evidence, draw conclusions supported by the analysis.
+structure:
+  - Define what is being analyzed and why it matters.
+  - Examine the relevant technical elements accurately.
+  - Present findings with appropriate depth and evidence.
+  - Draw conclusions that are supported by the analysis.
+constraints: >
+  The analysis must be technically accurate; errors damage authority more than
+  surface-level content. Depth should match the audience's level and the stakes
+  of the analysis. Acknowledge uncertainty where the analysis supports it.
+examples:
+  - "A detailed comparison or evaluation of tools, platforms, or approaches in the audience's domain."
+  - "A technical explanation of how a system works and what the implications are."
+anti_patterns:
+  - Technical errors or superficial analysis dressed as depth.
+  - Overclaiming what the analysis supports.
+  - Analysis without a clear point or application.
+failure_modes:
+  - Credibility loss from technical errors.
+  - Audience skepticism if the analysis is shallow.
+  - Authority damage if conclusions are unsupported.
+recommended_metrics:
+  - saves
+  - shares
+  - comments
+  - profile_visits
+variants:
+  - Comparative technical analysis: comparing options.
+  - Explanatory technical analysis: explaining how something works.
+  - Evaluative technical analysis: assessing a tool, approach, or system.
+composable_with:
+  - data_driven_revelation
+  - research_breakdown
+  - original_insight
+  - demonstration
+incompatible_with: none inherently; technical analysis is a content type
+evidence: >
+  theory: Demonstrated expertise, authority through competence, reliability, correctness
+  as depth signal. evidence: Validated for authority in technical domains when the
+  analysis is accurate; mechanism is strong. hypothesis: Effective when technically
+  accurate and appropriately deep; errors and shallowness damage authority.
+confidence: Validated
+performance_history: none
+status: Untested

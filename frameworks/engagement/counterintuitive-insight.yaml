@@ -1,0 +1,56 @@
+name: Counterintuitive Insight
+category: engagement
+objective: Share an insight that contradicts a common expectation in a way that is both surprising and correct, creating a moment of reappraisal.
+psychological_mechanism: Prediction error plus resolution. A counterintuitive insight initially violates expectation, then resolves it with a correct but non-obvious explanation. The resolution can be satisfying and can reposition the audience's understanding.
+target_audiences: Educational and insight-sharing audiences; domains where common wisdom is imperfect; audiences that value understanding.
+best_use_cases: Educational and insight-sharing content; domains where common wisdom is imperfect; audiences that value understanding.
+required_inputs:
+  - A common expectation or intuition.
+  - A counterintuitive finding or insight that is genuinely correct.
+  - An explanation of the mechanism or evidence that makes it correct.
+  - A practical or conceptual implication.
+generation_process: Identify a common expectation, find a correct but non-obvious insight that contradicts it, explain the mechanism, connect to an implication.
+structure:
+  - State the common expectation or intuition.
+  - Present the counterintuitive finding or insight.
+  - Explain the mechanism or evidence that makes it correct.
+  - Connect the insight to a practical implication.
+constraints: >
+  The insight must be genuinely correct, not merely surprising; a wrong
+  counterintuitive claim damages credibility. The explanation must bridge the gap
+  between intuition and reality. Avoid counterintuitive claims that are merely
+  contrarian without substance.
+examples:
+  - "A post revealing that a common practice is less effective than a non-obvious alternative, with evidence."
+  - "A post explaining why a common assumption about a technology or process is incomplete."
+anti_patterns:
+  - Surprising claims that are wrong.
+  - Insights that are counterintuitive only because they are obscure, not because they contradict real intuition.
+  - Insights without practical or conceptual payoff.
+failure_modes:
+  - Credibility loss if the claim is wrong.
+  - Audience skepticism if counterintuitive claims are overused.
+  - Insight fatigue if every piece claims to overturn common wisdom.
+recommended_metrics:
+  - saves (if the insight is useful)
+  - shares (if the reframing is valued)
+  - comments (if the insight sparks discussion or correction)
+  - profile_visits (if the author becomes a source of non-obvious understanding)
+variants:
+  - Evidence-counterintuitive: counterintuitive insight supported by data.
+  - Mechanism-counterintuitive: counterintuitive insight explained by a mechanism.
+  - Practice-counterintuitive: counterintuitive insight about a common practice.
+composable_with:
+  - data_driven_revelation
+  - research_breakdown
+  - curiosity_gap
+incompatible_with: none inherently.
+evidence: >
+  theory: prediction error, schema violation and resolution. evidence: validated in
+  educational contexts where the insight is correct and well-explained; broader
+  educational research supports the value of non-obvious but correct explanations.
+  hypothesis: higher saves, shares, and profile visits than non-counterintuitive
+  equivalents when the insight is correct and well-explained.
+confidence: Validated (mechanism and educational context); Promising (content application in target domain)
+performance_history: none
+status: Untested in target domain; high-confidence mechanism with correctness risk

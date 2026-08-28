@@ -1,0 +1,55 @@
+name: Journey
+category: storytelling
+objective: Share an ongoing process of learning, building, or exploring, creating a narrative of progress over time that builds connection and interest.
+psychological_mechanism: "Serial engagement and vicarious learning. A journey narrative creates ongoing interest through unresolved progression: the audience follows along as the journey develops."
+target_audiences: Audiences interested in process and ongoing development. Building-in-public audiences. Learning-narrative audiences. Contexts where ongoing engagement and connection are valuable.
+best_use_cases: Building in public, learning narratives, process sharing, contexts where ongoing engagement and connection are valuable, any context where the process is the content.
+required_inputs:
+  - A real and ongoing journey with a starting point and aim.
+  - Progress, setbacks, and learning along the way.
+  - Direction and insight: a journey without insight becomes mere documentation.
+  - Balance of progress with honesty about setbacks.
+generation_process: Establish the starting point and aim, share progress, setbacks, and learning, keep the journey moving with unresolved progression, extract lessons or insights as they emerge.
+structure:
+  - Establish the starting point and the aim.
+  - Share progress, setbacks, and learning along the way.
+  - Keep the journey moving; unresolved progression creates ongoing interest.
+  - Extract lessons or insights as they emerge.
+constraints: >
+  The journey should be real and ongoing; a manufactured journey loses authenticity.
+  Balance progress with honesty about setbacks. A journey without insight or direction
+  becomes mere documentation. Avoid over-sharing without audience value.
+examples:
+  - "A building-in-public series documenting the progress of a project over time."
+  - "A learning journey documenting the process of acquiring a skill or understanding."
+anti_patterns:
+  - Journeys without direction or insight.
+  - Manufactured drama.
+  - Over-sharing without audience value.
+failure_modes:
+  - Audience disengagement if the journey stalls without insight.
+  - Perception of narcissism if the journey is self-focused without audience value.
+  - Loss of interest if the journey lacks progression or stakes.
+recommended_metrics:
+  - repeat engagement
+  - comments
+  - shares
+  - profile_visits
+variants:
+  - Building-in-public journey: documenting a project's development.
+  - Learning journey: documenting the process of learning.
+  - Exploration journey: documenting the process of exploring an unknown.
+composable_with:
+  - story_lesson
+  - failure_insight
+  - discovery
+  - behind_the_scenes
+incompatible_with: none inherently; journey is a content type
+evidence: >
+  theory: Serial engagement, vicarious learning, ongoing narrative interest, process
+  transparency. evidence: Promising for ongoing engagement and connection; mechanism
+  is sound. hypothesis: Effective when the journey is real, has direction, and offers
+  audience value; authenticity and audience value are the constraints.
+confidence: Promising
+performance_history: none
+status: Untested in target domain

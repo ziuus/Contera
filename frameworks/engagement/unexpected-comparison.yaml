@@ -1,0 +1,53 @@
+name: Unexpected Comparison
+category: engagement
+objective: Capture attention by comparing two things that are not typically compared, creating a moment of cognitive surprise and a new frame for understanding.
+psychological_mechanism: Surprise via incongruity resolution. The mind expects certain associations; presenting an unexpected but meaningful comparison creates a brief incongruity that is resolved by discovering the connection, which can be satisfying and memorable.
+target_audiences: Audiences that value fresh frames and insight; audiences with enough familiarity with both sides to follow the comparison.
+best_use_cases: Explanation, insight-sharing, and contexts where a fresh frame adds value. Particularly effective when the comparison reframes a familiar problem.
+required_inputs:
+  - Two domains, concepts, or cases that are not usually compared.
+  - A specific, substantive comparison — not a superficial analogy.
+  - A meaningful insight drawn from the comparison.
+generation_process: Identify two non-typical comparison targets, develop a substantive comparison, draw a meaningful insight, ensure the comparison illuminates rather than obscures.
+structure:
+  - Identify two domains, concepts, or cases that are not usually compared.
+  - Make the comparison specific and substantive — not a superficial analogy.
+  - Draw a meaningful insight from the comparison.
+  - Ensure the comparison illuminates rather than obscures.
+constraints: >
+  The comparison must be thoughtful; superficial "X is like Y" comparisons are
+  forgettable. The insight drawn should be real, not forced. Audience needs enough
+  familiarity with both sides to follow.
+examples:
+  - "A post comparing two technologies or practices not usually compared, drawing a useful insight."
+  - "A post comparing a domain concept to an unexpected analogy that illuminates it."
+anti_patterns:
+  - Forced analogies.
+  - Comparisons that obscure more than they reveal.
+  - Comparisons the audience cannot follow.
+failure_modes:
+  - Perceived as contrived.
+  - Confusion if the comparison is too obscure.
+  - Diminishing novelty as comparisons become expected.
+recommended_metrics:
+  - saves (if the comparison is useful)
+  - shares (if the reframing is compelling)
+  - comments (if the comparison sparks discussion)
+  - read_through
+variants:
+  - Insight-comparison: comparison that reveals a non-obvious insight.
+  - Framework-comparison: comparing two frameworks or approaches.
+  - Domain-comparison: comparing across domains.
+composable_with:
+  - counterintuitive_insight
+  - data_driven_revelation
+  - storytelling
+incompatible_with: none inherently.
+evidence: >
+  theory: incongruity-resolution theory of humor and surprise; gestalt switching.
+  evidence: mechanism supported; effect on outcomes depends on the insight delivered.
+  hypothesis: higher attention and memorability than non-comparison equivalents when
+  the comparison is substantive and the insight is real.
+confidence: Promising (for attention and memorability); variable (for downstream outcomes)
+performance_history: none
+status: Untested in target domain

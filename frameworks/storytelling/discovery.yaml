@@ -1,0 +1,53 @@
+name: Discovery
+category: storytelling
+objective: Lead the audience through a process of discovering something, so that the audience experiences the discovery alongside the author.
+psychological_mechanism: Curiosity and participatory learning. Leading the audience through a discovery process creates a sense of shared revelation, which can be more engaging and memorable than simply stating the result. The audience experiences the moment of realization. Participatory discovery creates engagement through the process, not just the outcome.
+target_audiences: Audiences that value the process of getting to an answer. Educational audiences. Insight-sharing audiences. Technical audiences who value reasoning and investigation.
+best_use_cases: Educational content, insight-sharing, contexts where the process of getting to the answer is valuable or interesting, any context where a discovery narrative is authentic and valuable.
+required_inputs:
+  - A real discovery with a process the audience can follow.
+  - A starting question, confusion, or open situation.
+  - Steps of investigation, observation, or reasoning that are followable.
+  - A clear moment of realization and a stated discovery with implications.
+generation_process: Start from a question, confusion, or open situation, walk through the steps of investigation, observation, or reasoning, arrive at the discovery with a clear moment of realization, state the discovery and its implications.
+structure:
+  - Start from a question, confusion, or open situation.
+  - Walk through the steps of investigation, observation, or reasoning.
+  - Arrive at the discovery with a clear moment of realization.
+  - State the discovery and its implications.
+constraints: >
+  The discovery should be real and the process honest. The steps should be followable;
+  a discovery presented as magic is less engaging. Avoid fake discovery processes
+  that are really just conclusions in disguise. The discovery should be valuable,
+  not trivial.
+examples:
+  - "A post walking through the process of investigating a problem and arriving at a non-obvious answer."
+  - "A discovery narrative showing how an insight was found through observation or reasoning."
+anti_patterns:
+  - Fake discovery narratives.
+  - Discovery without a real result.
+  - Process that is opaque or unconvincing.
+  - Discovery that is trivial.
+failure_modes:
+  - Audience skepticism if the discovery feels staged.
+  - Disengagement if the process is boring or opaque.
+  - Lost value if the discovery is trivial.
+recommended_metrics:
+  - saves
+  - comments
+  - shares
+  - profile_visits
+variants:
+  - Data-driven discovery: discovery through data investigation.
+  - Observation-driven discovery: discovery through observation.
+  - Reasoning-driven discovery: discovery through reasoning.
+composable_with: data_driven_revelation, research_breakdown, technical_analysis, curiosity_gap, story_lesson
+incompatible_with: none inherently; discovery is a content type
+evidence: >
+  theory: Curiosity, participatory learning, realization moment and memory, shared
+  discovery. evidence: Promising for engagement and learning; mechanism is sound.
+  hypothesis: Effective when the discovery is real, the process is followable, and the
+  discovery is valuable; fake or trivial discoveries undermine effectiveness.
+confidence: Promising
+performance_history: none
+status: Untested in target domain
