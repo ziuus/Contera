@@ -29,31 +29,57 @@ The debate about whether AI coding agents "work" dominates the conversation.
 
 It's also the least useful question you can ask.
 
-Not because capability doesn't matter — it does. But "do they work?" collapses into "it depends," and "it depends" doesn't help you decide whether to invest in these tools, where to use them, or what to watch out for.
+Not because capability doesn't matter — it does. But "do they work?" collapses into "it depends."
 
-The more useful question is narrower and more honest: **for what, exactly?**
+And "it depends" doesn't help you decide whether to invest in these tools, where to use them, or what to watch out for.
 
-Because AI coding agents are not uniformly capable. They're uneven. And the unevenness is the whole story.
+The more useful question is narrower and more honest:
 
-Things they're genuinely useful for:
-- Boilerplate and repetitive code — CRUD endpoints, data models, test scaffolding. The stuff that's well-understood and tedious.
-- Explaining unfamiliar codebases — giving you a starting point when you're dropped into something new and need an overview.
-- Generating tests for well-defined behaviors — when the behavior is clear and the edge cases are enumerable.
-- Refactoring within a clear scope — renaming, extracting, restructuring when the boundaries are understood.
-- Documentation from code — when the code is already correct and the docs just need to catch up.
+**For what, exactly?**
 
-Things they still struggle with:
-- Complex architectural decisions — where the right answer depends on context that isn't in the code.
-- Debugging subtle, systemic issues — where the problem is in the interaction between components, not in one file.
-- Code that depends on deep domain context — where the real constraints aren't visible in the implementation.
-- Features that require understanding intent beyond the literal spec — where what you need is different from what you asked for.
-- Security-critical code without careful review — the agent can produce something that looks right and isn't.
+Because AI coding agents are not uniformly capable. They're uneven.
 
-None of this is surprising if you've used these tools. But the "do they work?" framing makes it sound like a yes/no debate when it's actually a capability map.
+And that unevenness is the whole story.
 
-Ask "for what?" instead. Then the question stops being about the tool and starts being about your situation. And that's a question you can actually answer.
+**Things they're genuinely useful for:**
 
-What's your map? One thing AI coding agents have made genuinely easier for you — and one thing they still can't touch. Share below.
+• Boilerplate and repetitive code — CRUD endpoints, data models, test scaffolding. The stuff that's well-understood and tedious.
+
+• Explaining unfamiliar codebases — giving you a starting point when you're dropped into something new and need an overview.
+
+• Generating tests for well-defined behaviors — when the behavior is clear and the edge cases are enumerable.
+
+• Refactoring within a clear scope — renaming, extracting, restructuring when the boundaries are understood.
+
+• Documentation from code — when the code is already correct and the docs just need to catch up.
+
+**Things they still struggle with:**
+
+• Complex architectural decisions — where the right answer depends on context that isn't in the code.
+
+• Debugging subtle, systemic issues — where the problem is in the interaction between components, not in one file.
+
+• Code that depends on deep domain context — where the real constraints aren't visible in the implementation.
+
+• Features that require understanding intent beyond the literal spec — where what you need is different from what you asked for.
+
+• Security-critical code without careful review — the agent can produce something that looks right and isn't.
+
+None of this is surprising if you've used these tools.
+
+But the "do they work?" framing makes it sound like a yes/no debate when it's actually a **capability map**.
+
+Ask **"for what?"** instead.
+
+Then the question stops being about the tool and starts being about your situation.
+
+And that's a question you can actually answer.
+
+**What's your map?**
+
+One thing AI coding agents have made genuinely easier for you — and one thing they still can't touch.
+
+Share below.
 
 ---
 
