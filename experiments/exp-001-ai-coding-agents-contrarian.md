@@ -13,6 +13,12 @@
 - **Objective:** High meaningful engagement — substantive comments, shares with endorsement, saves, profile visits, and constructive sentiment. NOT raw comment volume or hostile engagement.
 - **Topic:** AI coding agents — specifically, the "do they work?" framing that dominates the debate, and whether "for what, exactly?" is a more useful question.
 
+## Publication
+
+- **Published:** 2026-08-30
+- **URL:** https://www.linkedin.com/posts/ziuus_the-debate-about-whether-ai-coding-agents-share-7499387507189583872-WE_j/
+- **Status:** Published — awaiting results
+
 ## Framework
 
 - **Primary framework:** Contrarian
@@ -343,7 +349,7 @@ After publication, record metrics at a consistent time window (recommend 48-72 h
 
 ## Status
 
-**Proposed / pre-publication.** Actual results empty until published. Lessons empty until analyzed.
+**Published 2026-08-30.** Actual results empty until measurement window closes. Lessons empty until analyzed.
 
 ---
 
