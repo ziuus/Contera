@@ -1,4 +1,4 @@
-# Adaptive Content Framework Intelligence System
+# Contera — Content Framework System
 
 **Agent-native content research and experimentation system.**
 
@@ -39,9 +39,9 @@ After publishing, you or the agent record the experiment in `experiments/` with 
 ## Repository structure
 
 ```
-adaptive-content-framework-system/
+contera/
 ├── AGENTS.md                  # This file — agent instructions
-├── adaptive-content-framework-system.md   # Full technical specification
+├── contera.md                 # Full technical specification
 ├── README.md                  # Project overview
 ├── roadmap.md                 # Foundation summary and phase plan
 │

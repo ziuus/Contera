@@ -1,4 +1,4 @@
-# Adaptive Content Framework Intelligence System
+# Contera - Content Framework System
 
 **Agent-native content research and experimentation system.**
 
@@ -50,9 +50,9 @@ After publishing, record the experiment in `experiments/` with predicted vs. act
 ## Repository Structure
 
 ```
-adaptive-content-framework-system/
+contera/
 ├── AGENTS.md                  # Agent instructions — how to use this repo
-├── adaptive-content-framework-system.md   # Full technical specification
+├── contera.md                 # Full technical specification
 ├── README.md                  # This file
 ├── roadmap.md                 # Foundation summary and phase plan
 │
@@ -63,11 +63,11 @@ adaptive-content-framework-system/
 │   └── storytelling/          # 7 storytelling frameworks
 │
 ├── skills/                    # Agent-readable workflow skills
-│   ├── framework-selection.md # How to select frameworks for a given objective/audience/topic
-│   ├── engagement-engineering.md  # How to engineer for meaningful engagement
-│   ├── content-generation.md  # How to generate content from a framework
-│   ├── content-critique.md    # How to critique generated content before presenting
-│   └── framework-discovery.md # How to propose new frameworks from experiment patterns
+│   ├── framework-selection.md # How to select frameworks based on objective, audience, topic, platform, and constraints. Includes a 10-step process and output format.
+│   ├── engagement-engineering.md  # How to engineer content for meaningful engagement, including hook design, controversy calibration, visual strategy, and engagement quality vs. quantity.
+│   ├── content-generation.md  # How to generate content from a selected framework with fidelity to the mechanism, varying surface elements to avoid formula fatigue.
+│   ├── content-critique.md    # How to critique generated content before presenting — framework fidelity, constraint check, audience fit, objective alignment, credibility, risk, platform fit.
+│   └── framework-discovery.md # How to propose new frameworks from experiment patterns, including when to trigger discovery, how to evaluate patterns, and when not to propose.
 │
 ├── playbooks/                 # Content pipeline definitions (YAML)
 │   ├── high-engagement.yaml   # Pipeline for engagement-focused content
