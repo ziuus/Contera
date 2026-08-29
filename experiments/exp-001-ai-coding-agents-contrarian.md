@@ -349,7 +349,17 @@ After publication, record metrics at a consistent time window (recommend 48-72 h
 
 ## Status
 
-**Published 2026-08-30.** Actual results empty until measurement window closes. Lessons empty until analyzed.
+**Published 2026-08-30.** See `Publication` section for URL. Measurement in progress — initial metrics captured below; final results to be recorded after 48-72 hour window.
+
+## Initial Metrics (T+4 minutes)
+
+_Captured 4 minutes after publication. Very early — LinkedIn metrics evolve significantly over hours and days. Treat as baseline, not final results._
+
+- **Post impressions:** 93
+- **Profile viewers (from post):** 62
+- **Comments:** 0 (posting only 4 minutes ago; comments will accumulate)
+- **Shares:** Not yet visible
+- **Saves:** Not yet visible
 
 ---
 
