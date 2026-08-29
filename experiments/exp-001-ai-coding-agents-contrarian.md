@@ -75,63 +75,73 @@ _Captured 9 minutes after publication. Very early — LinkedIn metrics evolve si
 
 Statement hook + curiosity gap. Opens by naming a real, dominant debate ("do AI coding agents work?"), declares it the least useful question, and creates an information gap about what the more useful question is. The tension: the reader expects a yes/no capability take and gets a framing redirect instead. The gap is closed by naming the "for what, exactly?" question and grounding it in concrete categories.
 
-## Final Post (pre-publication)
+## Final Post (pre-publication / as published)
 
 The debate about whether AI coding agents "work" dominates the conversation.
 
 It's also the least useful question you can ask.
 
-Not because capability doesn't matter — it does. But "do they work?" collapses into "it depends."
+Not because capability doesn't matter — it does.
 
-And "it depends" doesn't help you decide whether to invest in these tools, where to use them, or what to watch out for.
+But "do they work?" usually ends with "it depends."
 
-The more useful question is narrower and more honest:
+And "it depends" doesn't help you decide where to use them, whether to invest in them, or what to watch out for.
+
+The more useful question is:
 
 **For what, exactly?**
 
-Because AI coding agents are not uniformly capable. They're uneven.
+Because AI coding agents aren't uniformly capable.
+
+They're uneven.
 
 And that unevenness is the whole story.
 
 **Things they're genuinely useful for:**
 
-• Boilerplate and repetitive code — CRUD endpoints, data models, test scaffolding. The stuff that's well-understood and tedious.
+• Boilerplate and repetitive code — CRUD endpoints, data models, test scaffolding.
 
-• Explaining unfamiliar codebases — giving you a starting point when you're dropped into something new and need an overview.
+• Explaining unfamiliar codebases — getting a useful overview when you're dropped into something new.
 
-• Generating tests for well-defined behaviors — when the behavior is clear and the edge cases are enumerable.
+• Generating tests for well-defined behavior — especially when the edge cases are clear.
 
-• Refactoring within a clear scope — renaming, extracting, restructuring when the boundaries are understood.
-
-• Documentation from code — when the code is already correct and the docs just need to catch up.
+• Refactoring within a defined scope — renaming, extracting, restructuring when the boundaries are understood.
 
 **Things they still struggle with:**
 
 • Complex architectural decisions — where the right answer depends on context that isn't in the code.
 
-• Debugging subtle, systemic issues — where the problem is in the interaction between components, not in one file.
+• Debugging subtle systemic issues — where the problem comes from interactions between components.
 
-• Code that depends on deep domain context — where the real constraints aren't visible in the implementation.
+• Deep domain-specific code — where the real constraints aren't visible in the implementation.
 
-• Features that require understanding intent beyond the literal spec — where what you need is different from what you asked for.
+• Security-critical work without careful review — because code can look correct while being fundamentally unsafe.
 
-• Security-critical code without careful review — the agent can produce something that looks right and isn't.
+None of this is particularly surprising if you've used these tools.
 
-None of this is surprising if you've used these tools.
+But the "do they work?" framing turns an uneven capability landscape into a yes/no debate.
 
-But the "do they work?" framing makes it sound like a yes/no debate when it's actually a **capability map**.
+That's the wrong question.
 
 Ask **"for what?"** instead.
 
-Then the question stops being about the tool and starts being about your situation.
+Then the conversation stops being about whether AI coding agents are "good" or "bad."
 
-And that's a question you can actually answer.
+It becomes about where they actually create leverage — and where human judgment still matters.
+
+That's a question you can actually answer.
 
 **What's your map?**
 
 One thing AI coding agents have made genuinely easier for you — and one thing they still can't touch.
 
 Share below.
+
+---
+
+### Post Edits Log
+
+- **T+35 min:** Author updated live post to shortened ~340-word variant for better mobile scrollover readability.
 
 ---
 
