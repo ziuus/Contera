@@ -15,9 +15,55 @@
 
 ## Publication
 
-- **Published:** 2026-08-30
+- **Published:** 2026-08-29
 - **URL:** https://www.linkedin.com/posts/ziuus_the-debate-about-whether-ai-coding-agents-share-7499387507189583872-WE_j/
-- **Status:** Published — awaiting results
+- **Status:** LIVE — measurement in progress
+
+## Measurement Protocol
+
+Collect metrics at fixed intervals. Do NOT check constantly.
+
+| Checkpoint | Timing |
+|---|---|
+| T+1 hour | 1 hour after publish |
+| T+6 hours | 6 hours after publish |
+| T+24 hours | 1 day after publish |
+| T+48 hours | 2 days after publish |
+| T+7 days | 1 week after publish |
+
+**Record at each checkpoint:**
+
+- Impressions
+- Reactions
+- Comments
+- Reposts
+- Saves (if visible)
+- Profile views attributable to post (if available)
+- Followers gained (if available)
+- Notable comment themes
+
+**Comment focus:** For this experiment, comments are more valuable than raw likes. Categorize each comment by type:
+
+1. Genuine disagreement
+2. Own experience shared
+3. Examples added
+4. Thesis challenged
+5. "100% agree" / low-effort endorsement
+
+### Status
+
+**LIVE.** Published 2026-08-29. Initial metrics captured at T+9 minutes (below). Final results to be recorded at T+48 hours and T+7 days.
+
+## Initial Metrics (T+9 minutes)
+
+_Captured 9 minutes after publication. Very early — LinkedIn metrics evolve significantly. Treat as baseline, not final results._
+
+- **Post impressions:** Not yet visible at this checkpoint
+- **Profile viewers (from post):** Not yet visible
+- **Comments:** 0
+- **Shares/Reposts:** 0
+- **Saves:** Not yet visible
+- **Reactions:** 0
 
 ## Framework
 
@@ -346,22 +392,6 @@ After publication, record metrics at a consistent time window (recommend 48-72 h
 - Timing, distribution, and platform state may influence results
 - Execution quality (how the post reads in practice, how the visual performs if used) affects outcomes
 - The specific categories and framing are the critical variables — a weaker version of either would change results
-
-## Status
-
-**Published 2026-08-30.** See `Publication` section for URL. Measurement in progress — initial metrics captured below; final results to be recorded after 48-72 hour window.
-
-## Initial Metrics (T+4 minutes)
-
-_Captured 4 minutes after publication. Very early — LinkedIn metrics evolve significantly over hours and days. Treat as baseline, not final results._
-
-- **Post impressions:** 93
-- **Profile viewers (from post):** 62
-- **Comments:** 0 (posting only 4 minutes ago; comments will accumulate)
-- **Shares:** Not yet visible
-- **Saves:** Not yet visible
-
----
 
 ## Framework Confidence
 
