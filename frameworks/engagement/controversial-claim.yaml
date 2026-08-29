@@ -50,4 +50,14 @@ evidence: >
   audience values argument.
 confidence: Promising
 performance_history: none
-status: Untested in target domain
+status: Untested
+agent_notes: >
+  This framework requires a real contradiction or tension — do not fabricate one. Before
+  using it, verify that the audience recognizes the stated belief and that the
+  counter-position is defensible. Weak controversy (a claim most people already agree
+  with) fails to create tension. Strong controversy (a claim that is indefensible) damages
+  credibility. The sweet spot is a claim that reasonable people can disagree with and that
+  the agent can support with reasoning. For audiences that value substantive argument,
+  this framework can drive quality discussion. Monitor comment quality, not just volume —
+  hostile or low-quality comments are a failure mode even if they increase engagement
+  numbers. in target domain

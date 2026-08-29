@@ -46,3 +46,13 @@ evidence: "theory: Expertise transference, cognitive utility, authority through 
 confidence: Validated
 performance_history: none
 status: Untested
+agent_notes: >
+  This framework requires reading and understanding the actual research — do not
+  summarize from memory or secondary sources. Accuracy is paramount. Misrepresenting
+  research damages authority more than it helps. The value is in extracting non-obvious
+  or actionable insights for the audience, not merely restating the abstract. Before
+  using this framework, verify the research is relevant and the breakdown adds value
+  beyond what the audience could get from the abstract. Acknowledge limitations and
+  caveats the research itself notes. This framework is best suited for research-valuing
+  audiences (academics, analysts, technical practitioners). For these audiences,
+  demonstrating engagement with primary sources builds authority.

@@ -48,3 +48,13 @@ evidence: "theory: Informational social influence (Deutsch & Gerard, 1955), conf
 confidence: Strongly Validated
 performance_history: none
 status: Untested in target domain
+status: Untested in target domain
+agent_notes: >
+  This framework requires proof from a group the audience considers relevant — generic or
+  irrelevant testimonials are ineffective. Before using it, verify the proof is genuine and
+  from a relevant reference group. Social proof adds credibility but does not replace a real
+  value proposition. The agent should prefer this framework when uncertainty or skepticism
+  is a barrier and relevant others have positively evaluated the option. For audiences that
+  value authority or evidence, social proof from expert or peer sources is most effective.
+  Avoid inflated or fabricated proof — this destroys trust. This framework pairs well with
+  case study and risk reversal.

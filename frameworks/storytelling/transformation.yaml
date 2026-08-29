@@ -49,3 +49,14 @@ evidence: >
 confidence: Validated
 performance_history: none
 status: Untested in target domain
+status: Untested in target domain
+agent_notes: >
+  This framework requires a credible transformation — exaggerated or unrealistic change
+  erodes trust. Before using it, verify the transformation is real and the before and after
+  states are specific and relatable. The path from before to after should be tangible — an
+  effortless transformation that is not real damages credibility. The agent should prefer
+  this framework when there is a genuine, meaningful change to show. For audiences that
+  value progress and improvement, this framework is emotionally compelling. The agent
+  should acknowledge the work involved — transformations that appear effortless feel fake.
+  This framework pairs well with before-after and case study. The specific before state
+  must be recognizable to the audience.

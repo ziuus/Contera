@@ -52,4 +52,11 @@ evidence: >
   accurate and appropriately deep; errors and shallowness damage authority.
 confidence: Validated
 performance_history: none
-status: Untested
+status: Untested in target domain
+agent_notes: >
+  Requires accurate, detailed technical analysis. The agent must understand the system being
+  analyzed at a level that supports credible analysis. Shallow or wrong analysis damages
+  authority more than it helps. Prefer this framework when the human has genuine technical
+  expertise to share. Demonstrate expertise through quality of analysis, not jargon or
+  complexity for its own sake. Best suited for technical audiences that value depth and
+  precision.

@@ -48,3 +48,16 @@ evidence: >
 confidence: Weak Evidence
 performance_history: none
 status: Untested; high-risk, use with caution
+agent_notes: >
+  This is the highest-risk engagement framework. Social identity theory strongly predicts
+  that in-group/out-group content drives reactions, but in social media contexts those
+  reactions are often hostile rather than constructive. Before using this framework, the
+  agent must assess: (1) Is the group boundary authentic and relevant to the audience, or
+  is it contrived? (2) What is the human's risk tolerance? (3) What is the account's
+  current position — can it absorb hostile backlash? (4) Is the engagement likely to be
+  the kind the human wants (discussion) or the kind this framework tends to produce
+  (hostility)? Do not use tribalism to punch down or target vulnerable groups. Do not use
+  it to manufacture conflict where none exists. This framework can damage community,
+  brand, and long-term trust even when it drives short-term engagement metrics. The agent
+  should default to recommending against this framework unless the human explicitly wants
+  the risks and has a clear, authentic group boundary to invoke.

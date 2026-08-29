@@ -54,3 +54,13 @@ evidence: >
 confidence: Promising
 performance_history: none
 status: Untested
+status: Untested
+agent_notes: >
+  This framework requires a reasoned prediction based on understanding of industry
+  trajectory, not a guess or a desire for engagement. Before using it, verify the
+  prediction is specific, has a real basis, and includes a timeframe where possible.
+  Vague predictions are unfalsifiable and not useful. Acknowledge uncertainty where
+  appropriate. Repeated failed predictions damage authority — be conservative with
+  predictions and track them for later accuracy evaluation. This framework pairs well
+  with data-driven revelation to ground the prediction. For industry-aware audiences,
+  this framework can establish the author as a forward-thinking voice.

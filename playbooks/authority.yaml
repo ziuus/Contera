@@ -1,0 +1,118 @@
+name: Authority Post
+description: Pipeline for content designed to demonstrate expertise, insight, or perspective — building the human's reputation as a credible, thoughtful voice in their domain.
+
+objective: demonstrate expertise and build authority
+
+stages:
+  - research
+  - identify_insight_or_position
+  - select_framework
+  - construct_argument
+  - evidence_check
+  - design_hook
+  - generate_concepts
+  - critique
+  - refine
+  - present_for_approval
+
+inputs:
+  audience: <who you're talking to>
+  topic: <what you're writing about>
+  domain: <your domain of expertise>
+  platform: <where this will be published>
+  objective_detail: <what kind of authority — original insight, technical depth, industry perspective, myth correction>
+  risk_tolerance: <low / medium / high>
+
+stage_details:
+  research:
+    description: Research the topic thoroughly. Gather data, studies, examples, arguments, and counter-arguments. Understand what's already been said and where the gaps or disagreements are.
+    outputs:
+      - key facts and data about the topic
+      - existing arguments and perspectives
+      - gaps, disagreements, or unsettled questions
+      - credible sources and evidence
+      - what would constitute a meaningful contribution
+
+  identify_insight_or_position:
+    description: Identify the insight, position, or perspective you want to communicate. This could be an original insight, a research finding, a technical analysis, a myth correction, or a defensible contrarian position. The key is that it reflects genuine understanding, not surface restatement.
+    outputs:
+      - the insight, position, or perspective
+      - why it matters
+      - what makes it non-obvious or valuable
+      - what evidence or reasoning supports it
+      - what the counter-argument would be
+
+  select_framework:
+    description: Read the framework library and select the primary authority framework, plus composition candidates if applicable.
+    reference: skills/framework-selection.md
+    outputs:
+      - primary framework name and reasoning
+      - composition candidates (if any) — e.g., data-driven revelation with counterintuitive insight
+      - frameworks considered and rejected, with reasons
+      - confidence level and what it means
+
+  construct_argument:
+    description: Construct the argument or narrative that carries the insight. Structure it so the audience can follow the reasoning, evaluate the evidence, and arrive at the insight themselves where possible.
+    outputs:
+      - argument structure or narrative arc
+      - key points in order
+      - evidence placement
+      - where the insight lands
+      - how counter-arguments are addressed
+
+  evidence_check:
+    description: Verify the evidence. Are the claims accurate? Are the sources credible? Is the reasoning sound? Is anything overstated or understated?
+    outputs:
+      - evidence accuracy assessment
+      - source credibility assessment
+      - reasoning soundness assessment
+      - any claims that need qualification or support
+      - any errors or gaps to correct
+
+  design_hook:
+    description: Design the hook — the first element that captures attention and signals that this content has something valuable. For authority content, the hook should signal expertise, insight, or a non-obvious perspective.
+    reference: skills/content-generation.md
+    outputs:
+      - hook type selection
+      - hook approach or draft
+      - how the hook signals value or insight
+      - how the hook connects to the framework
+
+  generate_concepts:
+    description: Generate 2-3 content variations using the selected framework, varying hook, tone, depth, and visual.
+    reference: skills/content-generation.md
+    outputs:
+      - 2-3 content drafts or detailed outlines
+      - framework fidelity for each
+      - variation notes for each
+
+  critique:
+    description: Critique each concept against the critique checklist — framework fidelity, constraints, audience fit, objective alignment, credibility, risk, platform fit. For authority content, credibility is paramount.
+    reference: skills/content-critique.md
+    outputs:
+      - critique findings for each concept
+      - recommended concept(s) with reasoning
+      - concerns and risks flagged, especially credibility risks
+
+  refine:
+    description: Revise the recommended concept based on critique findings, with emphasis on credibility, accuracy, and argument quality.
+    outputs:
+      - refined content draft
+      - changes made and why
+
+  present_for_approval:
+    description: Present the final recommendation to the human for approval. Include the insight, argument structure, evidence, and any qualifications or caveats.
+    outputs:
+      - final content recommendation
+      - insight and argument summary
+      - evidence and sources
+      - qualifications or caveats
+      - risks and mitigations, especially credibility risks
+      - alternative positions considered
+      - request for human approval before any publishing
+
+post_publication:
+  description: After publishing, record the experiment in experiments/ with predicted vs. actual results, including authority-relevant metrics like profile visits, follows, and inbound references.
+  reference: experiments/README.md
+  outputs:
+    - experiment record with framework, variant, prediction, actual results, observations, lessons

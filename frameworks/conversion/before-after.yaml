@@ -34,3 +34,13 @@ evidence: "theory: Contrast effect, anchoring, outcome visualization, mental sim
 confidence: Validated
 performance_history: none
 status: Untested in target domain
+status: Untested in target domain
+agent_notes: >
+  This framework requires a credible before and after — exaggerated contrast erodes trust.
+  Before using it, verify the contrast is real and the after state is desirable and relevant
+  to the audience. The path from before to after should be tangible — an effortless
+  transformation that is not real damages credibility. The agent should prefer this
+  framework when the audience can recognize the before state and the transformation is
+  genuinely valuable. For transformation narratives and product value demonstration, this
+  framework is effective. Avoid implying results that are not attainable. This framework
+  pairs well with case study and demonstration.

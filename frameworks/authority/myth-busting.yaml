@@ -52,3 +52,13 @@ evidence: >
 confidence: Validated
 performance_history: none
 status: Untested
+status: Untested
+agent_notes: >
+  This framework requires a genuinely incorrect claim that is prevalent — do not
+  manufacture myths to bust. Before using it, verify the myth is real and widely held,
+  and that the correction is accurate and well-supported. This framework is distinct from
+  contrarianism: myth busting corrects a factual error, not a debatable opinion. Soften
+  language for audiences that value respect. The correction must offer a better
+  alternative, not just negate the myth. For technical audiences, this framework can
+  establish expertise while providing genuine value. Prefer this framework when there is
+  a real, prevalent myth worth correcting, not when the agent must invent one.

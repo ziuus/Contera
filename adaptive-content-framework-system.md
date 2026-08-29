@@ -241,3 +241,336 @@ The initial framework library is organized by the primary objective the framewor
 Frameworks in this library are **initial hypotheses**, not established truths. Their inclusion reflects a reasonable basis — theoretical, anecdotal, or evidence-based — for testing, not a claim of validated effectiveness.
 
 ### 5.1 Engagement Frameworks
+
+---
+
+## 15. Agent Architecture — Agent-First, Instruction-Driven
+
+### 15.1 Design Philosophy
+
+The system is agent-first and instruction-driven, not application-orchestrated. The agent reads files — frameworks, skills, playbooks, experiments — and reasons through the workflow. There is no hard-coded orchestration layer, no services, no database, no API server, no MCP interface at V1.
+
+This architecture is inspired by the OpenMontage philosophy: the agent is the orchestrator; files contain the knowledge and instructions; tools provide capabilities. The intelligence lives in the files, not in code.
+
+```
+Agent + content knowledge + frameworks + pipelines + research → content
+```
+
+### 15.2 Role of Each Component
+
+**Human**
+- Defines the content objective, audience, topic, platform, and constraints.
+- Approves or rejects the agent's recommendations.
+- Publishes content (or delegates publishing).
+- Records experiments after publishing.
+
+**Agent**
+- Reads the relevant pipeline from `playbooks/`.
+- Reads the framework library in `frameworks/`.
+- Reads the relevant skills from `skills/`.
+- Researches the topic if needed.
+- Selects and combines frameworks based on objective, audience, topic, platform, and constraints.
+- Generates content concepts using the selected framework(s).
+- Critiques the concepts against framework fidelity, audience fit, objective alignment, credibility, and risk.
+- Presents recommendations for human approval.
+- Reads past experiments from `experiments/` to inform selection and discovery.
+
+**Framework Library (`frameworks/`)**
+- Contains 37 YAML documents across 4 categories.
+- Each document is knowledge the agent reasons with, not a template the agent fills in.
+- Frameworks include `agent_notes` fields that guide agent reasoning — when to use, when to avoid, what to verify.
+
+**Skills (`skills/`)**
+- Contains agent-readable workflow instructions: framework-selection, engagement-engineering, content-generation, content-critique, framework-discovery.
+- Skills are instructions the agent follows, not code the agent executes.
+
+**Playbooks (`playbooks/`)**
+- Contains pipeline definitions: high-engagement.yaml, high-conversion.yaml, authority.yaml.
+- Each pipeline defines the stages an agent should work through for a given content objective.
+- Pipelines are YAML, not code. They describe the process; the agent executes the process by reading skills and frameworks.
+
+**Research (`research/`)**
+- Contains psychology.md, persuasion.md, experimentation.md, sources.md.
+- Provides the agent with grounding in the mechanisms and evidence behind the frameworks.
+
+**Experiments (`experiments/`)**
+- Contains experiment records — files documenting inputs, predictions, results, observations, lessons.
+- Over time, these become the learning layer the agent reads to improve selection and propose new frameworks.
+
+**Schemas (`schemas/`)**
+- Contains framework.schema.md and experiment.schema.md.
+- Define the machine-readable structure of frameworks and experiments.
+
+### 15.3 What Is Not Built at V1
+
+- No application orchestrator or services.
+- No database.
+- No API.
+- No MCP server.
+- No autonomous publishing.
+- No ML models or statistical optimization.
+- No vector database.
+- No complex dashboard.
+
+### 15.4 What Is Built at V1
+
+- Framework library (YAML) — done.
+- Skills (Markdown) — done.
+- Playbooks (YAML) — done.
+- Research notes (Markdown) — done.
+- Experiment recording template and schema — done.
+- AGENTS.md — the file that tells the agent how to use this repository.
+- Updated specification reflecting this architecture.
+
+### 15.5 Human Approval Gate
+
+At V1, the agent does not publish autonomously. The agent presents content concepts and recommendations to the human. The human approves, edits, or rejects. This preserves human judgment and prevents the agent from publishing low-quality or risky content.
+
+The approval gate is not a temporary convenience. It is a design decision: the system learns from human choices as well as from experimental outcomes. The human's rejections and edits are data about what the agent got wrong.
+
+---
+
+## 16. Refactored Component Model
+
+The component model from Section 15.2 replaces the service-oriented model described earlier in this document. The earlier model — Framework Selector service, Framework Generator service, Critic service, Learning service, Database, API, MCP server — is not built at V1.
+
+The refactored model is:
+
+```
+Human
+  ↓
+Agent (reads files, reasons, generates, critiques, presents)
+  ↓
+Human approves or rejects
+  ↓
+Human publishes (or delegates)
+  ↓
+Agent or human records experiment
+  ↓
+Agent reads experiments for learning and discovery
+  ↓
+Loop repeats
+```
+
+Each cycle, the agent:
+1. Reads the pipeline for the objective.
+2. Reads the frameworks relevant to the objective, audience, topic, and platform.
+3. Reads the skills relevant to the stage.
+4. Reasons through the selection, generation, and critique.
+5. Presents to the human.
+6. After publishing, records or reviews the experiment.
+
+The agent does not need a "Framework Selector service" because it can read and reason about the framework library directly. It does not need a "Critic service" because it can apply the content-critique skill to its own output. It does not need a "Learning service" because the experiments are files it can read.
+
+The intelligence is in the files. The reasoning is in the agent.
+
+---
+
+## 17. Refactored Experiment System
+
+The experiment system is unchanged in purpose but simplified in implementation. Experiments are files, not database records. The agent reads them to learn.
+
+### 17.1 Experiment Record
+
+An experiment record is a file in `experiments/` following the experiment schema. At minimum, it contains:
+
+```yaml
+experiment_id: <unique identifier>
+date: <date>
+platform: <platform>
+audience: <audience description>
+objective: <objective>
+topic: <topic>
+framework: <framework name>
+framework_variant: <variant, if any>
+framework_combination: <combined frameworks, if any>
+hook: <hook type and approach>
+visual_strategy: <visual approach>
+prediction:
+  <metric>: <predicted range or value>
+actual_results:
+  <metric>: <actual value>
+qualitative_reactions: <observations>
+lessons: <what was learned>
+```
+
+### 17.2 Learning from Experiments
+
+The agent reads experiment records when:
+- Selecting frameworks for a new piece (to inform selection based on past results).
+- Critiquing its own predictions (to calibrate prediction accuracy).
+- Proposing new frameworks (to identify patterns across experiments).
+
+The learning is not automated statistical inference. It is the agent reading files and reasoning about patterns. At V1, this is sufficient. If the experiment corpus grows large and patterns become hard to detect by reading, the system can add structured analysis tools in a later phase.
+
+### 17.3 Experiment Naming
+
+Experiments are named with a date and descriptor:
+
+```
+experiments/
+├── 2026-08-28-linux-windows-identity-conflict.md
+├── 2026-09-02-ai-coding-agents-contrarian.md
+└── ...
+```
+
+Or, if YAML is preferred:
+
+```
+experiments/
+├── 2026-08-28-linux-windows.yaml
+├── 2026-09-02-ai-coding-agents.yaml
+└── ...
+```
+
+---
+
+## 18. Refactored Framework Discovery
+
+Framework discovery is unchanged in purpose — the system should be able to propose new frameworks from experiment patterns — but simplified in implementation.
+
+### 18.1 Discovery Process
+
+1. The agent reads experiment records, looking for patterns — outliers, recurring combinations, unexpected successes or failures.
+2. When a pattern suggests a candidate new framework, the agent drafts a framework spec using the framework schema.
+3. The agent presents the proposed framework to the human with the pattern evidence and a suggested test.
+4. The human approves, modifies, or rejects the proposal.
+5. If approved, the framework is added to the library as a YAML file with `status: Proposed` and `confidence: Unvalidated`.
+6. The framework is tested in future experiments. If it performs well, its status and confidence are updated.
+
+### 18.2 Discovery Skill
+
+The `skills/framework-discovery.md` skill guides the agent through this process. It defines when discovery is triggered, how to evaluate patterns, how to draft a framework spec, and when not to propose a new framework.
+
+### 18.3 Discovery Is Not Automated
+
+At V1, discovery is not an automated process that runs in the background. It is a reasoning process the agent engages in when it observes patterns in experiments. The agent proposes; the human disposes. This keeps discovery grounded in human judgment and prevents the system from proliferating weak frameworks.
+
+---
+
+## 19. MCP Architecture Evaluation
+
+### 19.1 MCP Is Not the System
+
+MCP (Model Context Protocol) is not the content framework intelligence system. MCP is a possible standardized tool interface between the agent and external capabilities. It is infrastructure, not the core value.
+
+### 19.2 When MCP Is Useful
+
+MCP may be useful when the system needs to interact with external tools or services in a standardized way. Potential MCP tools include:
+
+- `search_frameworks()` — search the framework library by objective, mechanism, or tag.
+- `get_framework(name)` — retrieve a single framework document.
+- `compare_frameworks(names)` — compare two or more frameworks on specified dimensions.
+- `create_experiment(record)` — record a new experiment.
+- `get_performance_history(framework)` — retrieve past experiment results for a framework.
+- `analyze_results()` — analyze experiment results for patterns.
+- `propose_framework(spec)` — propose a new framework for human review.
+- `validate_framework(spec)` — validate a framework document against the schema.
+
+### 19.3 What Should Remain Internal
+
+The following should remain internal agent reasoning, not exposed as MCP tools:
+
+- Framework selection reasoning — the agent reasons through the framework library using skills and the selection skill. This is not a tool call; it's reasoning.
+- Content generation — the agent generates content using frameworks and skills. This is not a tool call.
+- Critique — the agent critiques content using the critique skill. This is not a tool call.
+- Discovery reasoning — the agent identifies patterns and proposes frameworks by reading experiments. This is not a tool call.
+
+MCP tools should expose capabilities that benefit from standardization or external access, not the core reasoning processes.
+
+### 19.4 When to Add MCP
+
+Add MCP only when:
+- There is a demonstrated need for external tool access that benefits from standardization.
+- There is a demonstrated need for other agents or systems to access the framework library or experiment data.
+- The underlying system has been validated and the core loop is functioning.
+
+Do not build MCP infrastructure before the system has proven its value. The framework library, skills, playbooks, and experiment files are sufficient for V1.
+
+---
+
+## 20. Research Quality Standards
+
+### 20.1 Skepticism as a Default
+
+Be skeptical. Do not claim:
+
+> "This is proven to go viral."
+
+Instead use:
+
+> "This hypothesis predicts X because Y. Evidence currently available: Z."
+
+### 20.2 Knowledge Classification
+
+Separate knowledge into four categories:
+
+- **Known** — established fact or widely accepted principle with strong evidence.
+- **Supported** — reasonable evidence exists, but not definitive.
+- **Hypothesized** — plausible but not yet tested or supported by direct evidence.
+- **Unknown** — not enough information to classify.
+
+Every framework, mechanism attribution, and claim should be classified accordingly.
+
+### 20.3 Uncertainty Explicit
+
+Identify uncertainty explicitly. If a framework's effectiveness depends on a variable that has not been tested, say so. If a mechanism attribution is a hypothesis, label it as a hypothesis. Do not bury uncertainty in caveats at the end.
+
+### 20.4 Sources
+
+Use credible sources where possible. Distinguish:
+
+- **Research-backed principle** — supported by credible studies or established theory.
+- **Marketing folklore** — widely repeated but not well-supported.
+- **Our hypothesis** — our own claim, not yet tested.
+
+---
+
+## 21. Deliverables
+
+The repository at `adaptive-content-framework-system/` contains:
+
+```
+adaptive-content-framework-system/
+├── README.md
+├── adaptive-content-framework-system.md    # This specification
+├── AGENTS.md                               # Agent instructions
+├── roadmap.md                              # Foundation summary
+│
+├── frameworks/
+│   ├── engagement/                         # 10 YAML frameworks
+│   ├── conversion/                         # 10 YAML frameworks
+│   ├── authority/                          # 9 YAML frameworks
+│   └── storytelling/                       # 7 YAML frameworks
+│
+├── skills/
+│   ├── framework-selection.md
+│   ├── engagement-engineering.md
+│   ├── content-generation.md
+│   ├── content-critique.md
+│   └── framework-discovery.md
+│
+├── playbooks/
+│   ├── high-engagement.yaml
+│   ├── high-conversion.yaml
+│   └── authority.yaml
+│
+├── experiments/
+│   └── README.md
+│
+├── research/
+│   ├── psychology.md
+│   ├── persuasion.md
+│   ├── experimentation.md
+│   └── sources.md
+│
+└── schemas/
+    ├── framework.schema.md
+    └── experiment.schema.md
+```
+
+All framework YAMLs include `agent_notes` fields. All schemas include agent-reasoning guidance. The specification has been updated to reflect the agent-first architecture.
+
+---
+
+*End of specification.*

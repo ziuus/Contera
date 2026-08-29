@@ -49,3 +49,10 @@ evidence: >
 confidence: Promising
 performance_history: none
 status: Untested in target domain
+agent_notes: >
+  This framework is a delivery-level mechanism, not a standalone content strategy. It should
+  be composed with a framework that provides the substantive payload. An interruption without
+  substance reads as a gimmick. Before using it, verify the deviation is calibrated to the
+  audience's tolerance and the platform context. Repeated interruptions become the new
+  pattern — use sparingly. The agent should combine this with any framework that needs an
+  attention-opening boost.

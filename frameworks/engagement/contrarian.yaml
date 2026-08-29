@@ -51,3 +51,16 @@ evidence: >
 confidence: Promising
 performance_history: none
 status: Untested
+agent_notes: >
+  This framework requires a genuinely held assumption to challenge — without one, it
+  becomes contrarianism for its own sake, which is an anti-pattern. Before selecting
+  this framework, verify that the assumption is actually held by the audience, not a
+  straw man. The quality of the counter-position matters more than the surprise: a
+  defensible counter-position with mild surprise outperforms an indefensible one with
+  high surprise. Do not use this framework if the only available counter-position is
+  wrong or inflammatory. The agent should prefer this framework when the human has a
+  specific, defensible counter-position ready, not when the agent must invent one.
+  Credibility risk is real — if the counter-position is later shown to be wrong, the
+  author's authority is damaged. For audiences that value critical thinking (e.g.,
+  engineers, researchers, analysts), this framework is often effective. For audiences
+  that value harmony or consensus, use with caution.

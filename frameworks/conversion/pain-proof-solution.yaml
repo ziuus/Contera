@@ -36,3 +36,12 @@ evidence: "theory: Evidential influence, skepticism reduction, credibility throu
 confidence: Validated
 performance_history: none
 status: Untested in target domain
+status: Untested in target domain
+agent_notes: >
+  This framework is PAS with explicit evidence emphasis. The proof must be genuine and
+  relevant — weak or cherry-picked proof damages credibility. Before using it, verify the
+  proof actually supports the solution claim and addresses the audience's likely skepticism.
+  The agent should prefer this framework when skepticism is a significant barrier and there
+  is real evidence available. For evidence-aware audiences, this framework is more
+  effective than PAS alone. Ensure the proof is specific and verifiable, not vague or
+  anecdotal. If the evidence is weak, use PAS without the proof emphasis instead.

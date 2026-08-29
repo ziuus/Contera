@@ -54,3 +54,14 @@ evidence: >
 confidence: Promising
 performance_history: none
 status: Untested
+status: Untested
+agent_notes: >
+  This framework requires a genuinely defensible minority position backed by expertise.
+  Before using it, verify the author has the expertise to support the position and that
+  the position is genuinely defensible, not just contrarian for its own sake. A
+  contrarian position that collapses under scrutiny damages authority. The agent should
+  prefer this framework when the human has genuine expertise and a minority position that
+  is well-supported. For audiences that value independent thinking, this framework can
+  establish the author as a distinctive expert. Include the strongest counter-argument
+  and address it — this demonstrates rigor and reduces the appearance of contrarianism
+  for its own sake.

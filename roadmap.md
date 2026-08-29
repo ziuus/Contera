@@ -30,7 +30,7 @@ This is intentional. The same surface form (e.g., a numbered list) can serve dif
 
 ### 1.4 Most Frameworks Are Untested in the Target Domain
 
-The library contains 40 frameworks. Virtually all are classified as **Unvalidated** or **Promising** for the target domain (technology / AI / developer professionals). A few have stronger general evidence (social proof, risk reversal, case study, PAS), but none have been tested in the specific audience-context that the validation plan targets.
+The library contains 36 frameworks across four categories. Virtually all are classified as **Unvalidated** or **Promising** for the target domain (technology / AI / developer professionals). A few have stronger general evidence (social proof, risk reversal, case study, PAS), but none have been tested in the specific audience-context that the validation plan targets.
 
 This is not a weakness of the library; it is the reason for the validation plan. The library is a set of hypotheses, not a set of conclusions.
 
@@ -300,13 +300,13 @@ Before building the operational layer (selection logic, experiment execution, pe
 
 ## 9. Immediate Next Steps
 
-1. **Operationalize the scoring model.** Convert the Section 6 specification into a computable form — a function or set of rules that takes objective, audience, context, and a framework library and returns ranked candidates. Start simple.
+1. **Agent-first execution.** Use `AGENTS.md`, `skills/`, and `playbooks/` with an AI coding agent to execute initial content research, framework selection, generation, and critique.
 
-2. **Create the experiment execution template.** A practical template for designing, predicting, recording, and analyzing a single experiment. Make it easy to use.
+2. **Conduct initial 30-50 controlled experiments.** Select initial framework candidates, generate concepts using the agent pipeline, record predicted outcomes, publish, and record actual outcomes in `experiments/`.
 
-3. **Select the initial framework subset for testing.** Choose the strongest candidates plus a sampling of others. Document the rationale for the selection.
+3. **Evaluate learning loop.** Assess whether the agent-driven framework selection and post-hoc experiment recording produce measurably better content decisions over time.
 
-4. **Define the metric capture method for the chosen platform.** What will be measured, when, and how? Document the method so experiments are consistent.
+4. **Iterate frameworks & skills.** Refine `agent_notes` in framework YAMLs and update markdown skills based on experiment evidence.
 
 5. **Set up the experiment log.** A place to record experiments as they are run — could be a directory of experiment documents using the experiment schema, or a structured document.
 

@@ -49,3 +49,12 @@ evidence: "theory: Loss aversion (Kahneman & Tversky, 1979), cost-benefit evalua
 confidence: Validated
 performance_history: none
 status: Untested in target domain
+status: Untested in target domain
+agent_notes: >
+  This framework requires plausible ROI claims — invented numbers damage credibility. Before
+  using it, verify the audience makes decisions in ROI terms and that the numbers are
+  grounded in real data or clear assumptions. False precision is less credible than a clear
+  estimate with stated assumptions. The agent should prefer this framework for business and
+  economic decision contexts. For audiences that do not evaluate decisions on economic
+  grounds, this framework may be ineffective. If ROI is not the main barrier — trust or
+  risk is — address those first. This framework pairs well with case study and social proof.

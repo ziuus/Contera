@@ -51,3 +51,9 @@ evidence: >
 confidence: Promising (for engagement volume); variable (for engagement quality)
 performance_history: none
 status: Untested in target domain
+agent_notes: >
+  This framework requires a genuine two-sided debate — a false equivalence where one side
+  is clearly wrong is an anti-pattern. Before using it, verify both sides have real merit and
+  the debate is substantive, not performative. Monitor whether the debate generates substance
+  or noise. For audiences that enjoy argument as engagement, this framework can be effective.
+  Avoid debate topics that are personal or invasive.

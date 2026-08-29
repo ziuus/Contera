@@ -51,3 +51,15 @@ evidence: >
 confidence: Promising (for attention and memorability); variable (for downstream outcomes)
 performance_history: none
 status: Untested in target domain
+agent_notes: >
+  This framework is strongest for attention capture and memorability, not necessarily for
+  downstream outcomes like conversion or intent. The agent should use it when the human's
+  objective includes making a point memorable or reframing how the audience sees something.
+  The comparison must be substantive — a superficial "X is like Y" analogy is forgettable
+  and can make the author appear lazy or contrived. Before using this framework, verify
+  that the audience has enough familiarity with both sides of the comparison to follow it.
+  An obscure comparison that confuses the audience is a failure mode. The agent should
+  prefer this framework when there is a genuinely non-obvious but meaningful comparison
+  available, not when the agent must force one. This framework pairs well with
+  counterintuitive insight — the comparison can reveal the insight — and with
+  data-driven revelation — the comparison can be supported by data.

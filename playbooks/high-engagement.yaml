@@ -1,0 +1,103 @@
+name: High Engagement Post
+description: Pipeline for content designed to generate meaningful audience interaction — comments, shares, saves, reactions — aligned with a specific engagement objective.
+
+objective: maximize meaningful audience engagement
+
+stages:
+  - research_audience
+  - identify_topic_angle
+  - select_framework
+  - design_hook
+  - design_visual
+  - generate_concepts
+  - critique
+  - refine
+  - present_for_approval
+
+inputs:
+  audience: <who you're talking to>
+  topic: <what you're writing about>
+  angle: <specific angle or claim, if any>
+  platform: <where this will be published>
+  objective_detail: <what kind of engagement matters — comments, shares, saves, reactions>
+  risk_tolerance: <low / medium / high>
+
+stage_details:
+  research_audience:
+    description: Understand the audience's beliefs, pain points, identity, and what content they respond to.
+    outputs:
+      - audience beliefs and assumptions related to the topic
+      - audience identity markers relevant to the topic
+      - known engagement patterns for this audience
+      - topics or angles the audience has shown interest in
+
+  identify_topic_angle:
+    description: Define the specific topic and angle. What's the claim, question, or observation? What's at stake?
+    outputs:
+      - clear topic definition
+      - specific angle or claim
+      - what's controversial, surprising, or valuable about this angle
+      - what the audience currently believes about this
+
+  select_framework:
+    description: Read the framework library and select the primary framework, plus composition candidates if applicable.
+    reference: skills/framework-selection.md
+    outputs:
+      - primary framework name and reasoning
+      - composition candidates (if any) and why they add value
+      - frameworks considered and rejected, with reasons
+      - confidence level and what it means
+
+  design_hook:
+    description: Design the hook — the first element that captures attention. Choose hook type, specific wording approach, and how it sets up the framework's mechanism.
+    reference: skills/engagement-engineering.md
+    outputs:
+      - hook type selection
+      - hook approach or draft
+      - how the hook creates tension or curiosity
+      - how the hook connects to the framework
+
+  design_visual:
+    description: Design the visual strategy. Choose visual approach that supports the framework and platform.
+    reference: skills/engagement-engineering.md
+    outputs:
+      - visual approach (contradiction, evidence, narrative, identity, or none)
+      - visual description or concept
+      - how the visual supports the framework
+
+  generate_concepts:
+    description: Generate 2-3 content variations using the selected framework, varying hook, tone, intensity, or visual.
+    reference: skills/content-generation.md
+    outputs:
+      - 2-3 content drafts or detailed outlines
+      - framework fidelity for each
+      - variation notes for each
+
+  critique:
+    description: Critique each concept against the critique checklist — framework fidelity, constraints, audience fit, objective alignment, credibility, risk, platform fit.
+    reference: skills/content-critique.md
+    outputs:
+      - critique findings for each concept
+      - recommended concept(s) with reasoning
+      - concerns and risks flagged
+
+  refine:
+    description: Revise the recommended concept based on critique findings.
+    outputs:
+      - refined content draft
+      - changes made and why
+
+  present_for_approval:
+    description: Present the final recommendation to the human for approval. Include framework reasoning, content draft, and any risks or alternatives.
+    outputs:
+      - final content recommendation
+      - framework and composition reasoning
+      - risks and mitigations
+      - alternative approaches considered
+      - request for human approval before any publishing
+
+post_publication:
+  description: After publishing, record the experiment in experiments/ with predicted vs. actual results.
+  reference: experiments/README.md
+  outputs:
+    - experiment record with framework, variant, prediction, actual results, observations, lessons

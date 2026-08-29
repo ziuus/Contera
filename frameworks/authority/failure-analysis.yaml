@@ -54,3 +54,13 @@ evidence: >
 confidence: Promising
 performance_history: none
 status: Untested
+status: Untested
+agent_notes: >
+  This framework requires a genuine failure with real insight — do not fabricate or
+  inflate failures for content. Before using it, verify the failure is real and the
+  analysis reveals something useful. The value is in the insight and lessons, not the
+  failure itself. Be honest about the author's role in the failure without being
+  self-indulgent. For audiences that value learning and authenticity, this framework
+  builds trust through honesty. Prefer this framework when there is a real failure with
+  genuine lessons, not when the agent must manufacture a failure narrative. This
+  framework pairs well with original insight if the failure led to a non-obvious insight.

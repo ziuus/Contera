@@ -1,0 +1,123 @@
+name: High Conversion Post
+description: Pipeline for content designed to generate qualified action — clicks, signups, leads, or sales — by moving the audience from problem recognition to solution commitment.
+
+objective: generate qualified action or conversion
+
+stages:
+  - understand_offer
+  - identify_pain
+  - research_audience
+  - select_framework
+  - design_hook
+  - generate_concepts
+  - objection_check
+  - conversion_review
+  - critique
+  - refine
+  - present_for_approval
+
+inputs:
+  audience: <who you're talking to>
+  offer_or_solution: <what you're offering or advocating>
+  topic: <what you're writing about>
+  platform: <where this will be published>
+  conversion_goal: <what action you want — click, signup, lead, sale>
+  risk_tolerance: <low / medium / high>
+
+stage_details:
+  understand_offer:
+    description: Clarify what you're offering or advocating. What problem does it solve? What's the value? What's the proof? What's the call to action?
+    outputs:
+      - clear offer or solution definition
+      - problem it solves
+      - value proposition
+      - proof available (data, case results, demonstration, testimonials)
+      - desired next step (call to action)
+
+  identify_pain:
+    description: Identify the specific pain, problem, or desire the audience has that the offer addresses. Be specific — the more recognizable the pain, the stronger the conversion.
+    outputs:
+      - specific pain or problem statement
+      - emotional or practical stakes of the pain
+      - how the audience currently experiences this pain
+      - what the audience has tried or considered
+
+  research_audience:
+    description: Understand the audience's beliefs, skepticism level, decision criteria, and what evidence they find persuasive.
+    outputs:
+      - audience beliefs about the problem domain
+      - audience skepticism level
+      - decision criteria the audience uses
+      - evidence types the audience respects
+
+  select_framework:
+    description: Read the framework library and select the primary conversion framework, plus composition candidates if applicable.
+    reference: skills/framework-selection.md
+    outputs:
+      - primary framework name and reasoning
+      - composition candidates (if any) — e.g., social proof, objection rebuttal, risk reversal
+      - frameworks considered and rejected, with reasons
+      - confidence level and what it means
+
+  design_hook:
+    description: Design the hook — the first element that captures attention and creates relevance. The hook should connect to the pain or desire the offer addresses.
+    reference: skills/content-generation.md
+    outputs:
+      - hook type selection
+      - hook approach or draft
+      - how the hook creates relevance to the pain
+      - how the hook connects to the framework
+
+  generate_concepts:
+    description: Generate 2-3 content variations using the selected framework, varying hook, proof emphasis, tone, and visual.
+    reference: skills/content-generation.md
+    outputs:
+      - 2-3 content drafts or detailed outlines
+      - framework fidelity for each
+      - variation notes for each
+
+  objection_check:
+    description: Identify the most likely objections or skepticism the audience will have, and check whether the content addresses them.
+    outputs:
+      - list of likely objections
+      - whether each objection is addressed in the content
+      - recommendations for addressing unaddressed objections
+
+  conversion_review:
+    description: Review the content specifically for conversion effectiveness — does it lead clearly to the desired action? Is the call to action clear and low-friction? Is the value proposition compelling?
+    outputs:
+      - call to action clarity assessment
+      - value proposition strength assessment
+      - friction points identified
+      - conversion path clarity
+
+  critique:
+    description: Critique each concept against the critique checklist — framework fidelity, constraints, audience fit, objective alignment, credibility, risk, platform fit.
+    reference: skills/content-critique.md
+    outputs:
+      - critique findings for each concept
+      - recommended concept(s) with reasoning
+      - concerns and risks flagged
+
+  refine:
+    description: Revise the recommended concept based on critique and conversion review findings.
+    outputs:
+      - refined content draft
+      - changes made and why
+
+  present_for_approval:
+    description: Present the final recommendation to the human for approval. Include framework reasoning, content draft, objection handling, and conversion path.
+    outputs:
+      - final content recommendation
+      - framework and composition reasoning
+      - objection handling summary
+      - conversion path clarity
+      - risks and mitigations
+      - alternative approaches considered
+      - request for human approval before any publishing
+
+post_publication:
+  description: After publishing, record the experiment in experiments/ with predicted vs. actual results, including conversion metrics.
+  reference: experiments/README.md
+  outputs:
+    - experiment record with framework, variant, prediction, actual results (including conversion metrics), observations, lessons

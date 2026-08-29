@@ -50,3 +50,14 @@ evidence: >
 confidence: Promising
 performance_history: none
 status: Untested
+agent_notes: >
+  This framework requires a real identity tension — do not manufacture conflict between
+  an identity the audience doesn't actually hold and their behavior. Before using this
+  framework, verify the identity is authentic to the audience and the tension is real and
+  specific. The resolution path is critical: identity conflict without a constructive
+  resolution triggers defensiveness and backlash. The agent should prefer this framework
+  when there is a genuine, productive tension between who the audience wants to be and
+  what they do. For audiences with strong professional identities (developers, founders,
+  designers), this framework can be effective. Avoid shaming language — frame the tension
+  as an invitation to resolve, not an attack. The agent should include themselves in the
+  tension where possible (self-directed variant) to reduce perceived moralizing.

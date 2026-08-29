@@ -51,3 +51,14 @@ evidence: >
 confidence: Promising
 performance_history: none
 status: Untested in target domain
+status: Untested in target domain
+agent_notes: >
+  This framework requires a genuine process of discovery — the audience should experience
+  the discovery alongside the author, not be told the answer first. Before using it, verify
+  the discovery is real and the journey is specific. Do not give away the conclusion at the
+  start — that defeats the framework. The agent should prefer this framework when there is
+  a genuine discovery process worth sharing and the audience would value experiencing it.
+  Opening with the conclusion defeats the framework. This framework pairs well with curiosity
+  gap and storytelling variants. For educational and insight-sharing content, this framework
+  can be highly engaging. Ensure the discovery is genuinely interesting, not a trivial
+  process dressed up as discovery.

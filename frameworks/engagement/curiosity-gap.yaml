@@ -52,3 +52,14 @@ evidence: >
 confidence: Validated (mechanism); Promising (content application)
 performance_history: none
 status: Untested in target domain
+agent_notes: >
+  This framework works best as a hook-level mechanism rather than a standalone framework.
+  The agent should combine it with a framework that provides the substantive payload —
+  curiosity gap creates the tension, but something else should resolve it. A curiosity
+  gap that is not closed damages trust and creates frustration. Before using this
+  framework, verify that the content can actually deliver on the gap it creates. Do not
+  use curiosity gap to create clickbait — a gap that promises more than the content
+  delivers is an anti-pattern. The agent should prefer this framework when there is a
+  genuine information gap the audience would want to close, not when the agent must
+  invent one. For educational and explanatory content, this framework is often effective
+  as an opening element.

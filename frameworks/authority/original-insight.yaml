@@ -1,56 +1,64 @@
 name: Original Insight
 category: authority
 objective: Establish authority by contributing a non-obvious insight that reflects genuine understanding or synthesis.
-psychological_mechanism: Expertise signaling and novelty. An original insight shows that the author has understood something non-trivially and can offer value beyond what the audience already knows. It positions the author as a thinker, not merely a repeater.
-target_audiences: Audiences that value non-obvious understanding. Thought leadership audiences. Domains where the audience looks to the author for perspective.
-best_use_cases: Thought leadership, expertise positioning, contexts where the audience values non-obvious understanding.
+psychological_mechanism: Expertise signaling and intellectual value. An original insight signals that the author has understanding that goes beyond restating what's already known, which builds authority with audiences that value depth.
+target_audiences: Audiences that value expertise, depth, and non-obvious understanding. Technical, research-aware, or analytical audiences.
+best_use_cases: When you have a genuine insight that's non-obvious and valuable. When the audience respects depth and originality. When you want to establish or reinforce distinctive authority.
 required_inputs:
-  - A question, assumption, or area where non-obvious understanding is possible.
-  - Reasoning sufficient to make the insight evaluable and credible.
-  - Connection of the insight to implications or applications.
-  - Awareness of what is already known to the audience.
-generation_process: Identify a question or area where non-obvious understanding is possible, develop the insight with reasoning, connect to implications or applications, avoid pretending novelty where the insight is well-known to the audience.
+  - A genuine, non-obvious insight based on understanding, synthesis, or observation.
+  - The reasoning or evidence that supports the insight.
+  - Understanding of what the audience already believes, so the insight is actually non-obvious to them.
+generation_process: Develop the insight from genuine understanding or observation, verify it's non-obvious and defensible, articulate the reasoning clearly, connect it to a practical or conceptual implication.
 structure:
-  - Identify a question, assumption, or area where non-obvious understanding is possible.
-  - Present the insight with enough reasoning to be evaluable and credible.
-  - Connect the insight to implications or applications.
-  - Avoid pretending novelty where the insight is well-known in the audience's circle.
+  - State what's commonly believed or understood (so the insight's non-obviousness is clear).
+  - Present the original insight clearly.
+  - Explain the reasoning, evidence, or observation that supports it.
+  - Connect the insight to a practical or conceptual implication.
 constraints: >
-  The insight should be genuinely non-obvious to the target audience, not novel only
-  to a naive observer. Reasoning must support the insight; an unsubstantiated claim
-  of insight is not authority. Original insight is high-effort and high-risk: wrong
-  or shallow insights damage authority.
+  The insight must be genuinely non-obvious and defensible, not merely surprising or
+  contrarian. A shallow or wrong insight damages credibility more than it helps. The
+  insight should be relevant to the audience. Avoid insights that are obvious to the
+  audience even if non-obvious to you.
 examples:
-  - "A non-obvious observation about a practice, trend, or system in the audience's domain, with supporting reasoning."
-  - "A synthesis that connects threads the audience had not connected."
+  - "An insight about why a common practice in software development doesn't work the way people think, based on observed reasoning or evidence."
+  - "A synthesis insight connecting two domains or observations that haven't been connected before."
 anti_patterns:
-  - Claiming novelty for common knowledge.
-  - Insights without supporting reasoning.
-  - Shallow insights dressed up as depth.
+  - Insight that is only surprising because it's obscure, not because it contradicts real understanding.
+  - Insight that is wrong or shallow.
+  - Insight presented without reasoning or evidence.
+  - Insight fatigue from overusing the "non-obvious" frame.
 failure_modes:
-  - Credibility loss if the insight is wrong or shallow.
-  - Audience skepticism if original insight becomes a repeated claim without substance.
-  - Authority damage if the insight is perceived as derivative.
+  - Credibility damage if the insight is wrong or shallow.
+  - Audience skepticism if insights are overused without substance.
+  - The insight is non-obvious to the author but not to the audience.
+  - Insight without practical or conceptual payoff.
 recommended_metrics:
-  - saves
-  - shares
-  - profile_visits
-  - comments
+  - profile_visits (if the author becomes a source of insight)
+  - saves (if the insight is useful)
+  - shares (if the insight is valued)
+  - comments (if the insight sparks discussion or adds perspective)
+  - follows (if the audience wants more insight)
 variants:
-  - Synthesis insight: connecting threads the audience had not connected.
-  - Non-obvious observation: a single sharp observation that challenges or refines a common view.
-  - Predictive insight: an insight that implies a future outcome.
+  - Synthesis insight: connecting observations or domains that haven't been connected.
+  - Correction insight: identifying a subtle error or gap in common understanding.
+  - Predictive insight: an insight about a future development based on mechanism understanding.
 composable_with:
   - data_driven_revelation
-  - research_breakdown
   - counterintuitive_insight
-  - storytelling
-incompatible_with: none inherently; original insight is a content type that can combine with supporting frameworks
+  - research_breakdown
+  - curiosity_gap
+incompatible_with: social_proof when the insight relies on being distinctive rather than consensus-driven
 evidence: >
-  theory: Expertise signaling, novelty and attention, synthesis as depth signal.
-  evidence: Promising for authority building when the insight is genuine; mechanism
-  is sound. hypothesis: Effective when the insight is genuinely non-obvious and
-  well-reasoned; shallow or derivative claims damage authority.
+  theory: Expertise signaling, intellectual value, non-obviousness as attention driver.
+  evidence: mechanism plausible; observed in expert content that builds authority over
+  time. hypothesis: Higher authority-building effect than consensus or restatement
+  content when the insight is genuinely non-obvious, correct, and well-explained.
 confidence: Promising
 performance_history: none
-status: Untested
+status: Untested in target domain
+agent_notes: >
+  This is a high-cost, high-reward framework. It requires genuine insight — not just
+  restating or repackaging. The agent should verify that the insight is actually
+  non-obvious to the target audience, not just to the author. Prefer this framework
+  when the human has a genuine insight to share. Do not use this framework to invent
+  insights — that produces shallow or wrong content that damages authority.

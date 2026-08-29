@@ -1,55 +1,62 @@
 name: Journey
 category: storytelling
 objective: Share an ongoing process of learning, building, or exploring, creating a narrative of progress over time that builds connection and interest.
-psychological_mechanism: "Serial engagement and vicarious learning. A journey narrative creates ongoing interest through unresolved progression: the audience follows along as the journey develops."
-target_audiences: Audiences interested in process and ongoing development. Building-in-public audiences. Learning-narrative audiences. Contexts where ongoing engagement and connection are valuable.
-best_use_cases: Building in public, learning narratives, process sharing, contexts where ongoing engagement and connection are valuable, any context where the process is the content.
+psychological_mechanism: Narrative continuity and aspiration. A journey narrative creates a sense of ongoing development that the audience can follow, root for, or learn from. It builds connection through shared process and aspiration through visible progress.
+target_audiences: Audiences that value process, learning, and development. Audiences that want to follow a creator's or practitioner's ongoing work.
+best_use_cases: Ongoing projects, learning processes, building journeys, explorations. Any context where the process itself is valuable or interesting to the audience.
 required_inputs:
-  - A real and ongoing journey with a starting point and aim.
-  - Progress, setbacks, and learning along the way.
-  - Direction and insight: a journey without insight becomes mere documentation.
-  - Balance of progress with honesty about setbacks.
-generation_process: Establish the starting point and aim, share progress, setbacks, and learning, keep the journey moving with unresolved progression, extract lessons or insights as they emerge.
+  - A real ongoing process the author is engaged in.
+  - Specific moments, observations, or developments from the process.
+  - A sense of direction or progress — where the journey is heading.
+generation_process: Identify the ongoing process, select specific moments or developments that are interesting or illustrative, present them as part of a continuing journey, connect to what's next.
 structure:
-  - Establish the starting point and the aim.
-  - Share progress, setbacks, and learning along the way.
-  - Keep the journey moving; unresolved progression creates ongoing interest.
-  - Extract lessons or insights as they emerge.
+  - Establish the journey — what the author is doing and why.
+  - Share a specific moment, observation, or development from the process.
+  - Reflect on what it means or what was learned.
+  - Connect to the continuing journey — what's next, what's being explored.
 constraints: >
-  The journey should be real and ongoing; a manufactured journey loses authenticity.
-  Balance progress with honesty about setbacks. A journey without insight or direction
-  becomes mere documentation. Avoid over-sharing without audience value.
+  The journey must be real and ongoing. Fabricated or staged journeys damage trust.
+  The moments shared should be specific and genuine, not generic. Avoid journey
+  narratives that feel performative or self-indulgent without value to the audience.
 examples:
-  - "A building-in-public series documenting the progress of a project over time."
-  - "A learning journey documenting the process of acquiring a skill or understanding."
+  - "A post sharing a specific development or learning moment from an ongoing project."
+  - "A post about a process the author is developing, with a specific observation from recent work."
 anti_patterns:
-  - Journeys without direction or insight.
-  - Manufactured drama.
-  - Over-sharing without audience value.
+  - Fabricated or staged process.
+  - Journey without specific, genuine moments.
+  - Process that feels performative without value to the audience.
+  - Journey that never resolves or develops — chronic unfinished narrative.
 failure_modes:
-  - Audience disengagement if the journey stalls without insight.
-  - Perception of narcissism if the journey is self-focused without audience value.
-  - Loss of interest if the journey lacks progression or stakes.
+  - Audience disengagement if the journey feels self-indulgent or performative.
+  - Skepticism if the process is not real or genuine.
+  - Loss of interest if the journey lacks direction or development.
+  - Trust damage if the journey is fabricated.
 recommended_metrics:
-  - repeat engagement
-  - comments
-  - shares
-  - profile_visits
+  - comments (if the audience engages with the process)
+  - shares (if the journey is valuable to others)
+  - profile_visits (if the audience wants to follow the journey)
+  - follows (if the audience wants to continue following)
 variants:
-  - Building-in-public journey: documenting a project's development.
-  - Learning journey: documenting the process of learning.
-  - Exploration journey: documenting the process of exploring an unknown.
+  - Learning journey: the author is learning something and sharing the process.
+  - Building journey: the author is building something and sharing the process.
+  - Exploration journey: the author is exploring a domain or question and sharing the process.
 composable_with:
-  - story_lesson
-  - failure_insight
   - discovery
-  - behind_the_scenes
-incompatible_with: none inherently; journey is a content type
+  - failure_insight
+  - story_lesson
+  - original_insight
+incompatible_with: none inherently; journey is a content type that can combine with many frameworks
 evidence: >
-  theory: Serial engagement, vicarious learning, ongoing narrative interest, process
-  transparency. evidence: Promising for ongoing engagement and connection; mechanism
-  is sound. hypothesis: Effective when the journey is real, has direction, and offers
-  audience value; authenticity and audience value are the constraints.
+  theory: narrative continuity, process sharing as connection and trust builder,
+  aspiration through visible progress. evidence: mechanism plausible; observed in
+  content that builds audience connection through ongoing process sharing. hypothesis:
+  Higher connection and follow-through effect than one-off content when the journey is
+  genuine, specific, and valuable to the audience.
 confidence: Promising
 performance_history: none
-status: Untested in target domain
+status: Untested
+agent_notes: >
+  The journey must be genuine and ongoing. The agent should verify that there is a real
+  process to share, not fabricate a journey. The value is in the specific moments and
+  observations, not the abstract idea of a journey. Avoid chronic unfinished narratives
+  that never develop — the journey should have direction and progress.

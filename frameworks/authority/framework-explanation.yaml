@@ -46,3 +46,12 @@ evidence: "theory: Expertise structuring, cognitive utility, schema provision, d
 confidence: Promising
 performance_history: none
 status: Untested
+status: Untested
+agent_notes: >
+  This framework requires a genuinely useful conceptual framework, not a relabeling of
+  common sense. Before using it, verify the framework actually helps the audience think or
+  act differently. A framework that is obvious to the audience is not useful. Explain the
+  framework clearly with an application example. Acknowledge limitations — a framework
+  presented as universal when it has clear boundaries creates skepticism. Prefer this
+  framework when the human has a genuine conceptual contribution, not when the agent must
+  invent one.

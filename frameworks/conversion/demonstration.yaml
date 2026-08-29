@@ -41,3 +41,13 @@ evidence: "theory: Direct evidence, reduction of abstraction, visual persuasion,
 confidence: Validated
 performance_history: none
 status: Untested in target domain
+status: Untested in target domain
+agent_notes: >
+  This framework requires a real demonstration — staged or misleading demonstrations damage
+  credibility. Before using it, verify the demonstration is authentic and the result is
+  accurately represented. The demonstration must be relevant to what the audience cares
+  about — an impressive but irrelevant demo does not convert. The agent should prefer this
+  framework when showing is more persuasive than telling and the audience is visual or
+  empirical. For product value and methodology effectiveness, this framework is highly
+  effective. Connect the demonstration result to the audience's situation. This framework
+  pairs well with before-after and case study.

@@ -53,3 +53,13 @@ evidence: >
 confidence: Validated
 performance_history: none
 status: Untested in target domain
+status: Untested in target domain
+agent_notes: >
+  This framework requires a real, compelling story — fabricated stories damage trust. Before
+  using it, verify the story is genuine and the lesson actually follows from it. A
+  non-sequitur lesson wastes the story's effect. The agent should prefer this framework
+  when there is a concrete story that carries a valuable lesson. For educational and
+  persuasion contexts, this framework makes the point more accessible than abstract claims.
+  Story quality and lesson relevance are the constraints. This framework pairs well with
+  original insight and failure-insight. The agent should avoid stories without a real lesson
+  or lessons that do not follow from the story.

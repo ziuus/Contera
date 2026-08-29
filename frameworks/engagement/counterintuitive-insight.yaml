@@ -51,6 +51,15 @@ evidence: >
   educational research supports the value of non-obvious but correct explanations.
   hypothesis: higher saves, shares, and profile visits than non-counterintuitive
   equivalents when the insight is correct and well-explained.
-confidence: Validated (mechanism and educational context); Promising (content application in target domain)
+confidence: Validated (mechanism); Promising (content application in target domain)
 performance_history: none
-status: Untested in target domain; high-confidence mechanism with correctness risk
+status: Untested in target domain
+agent_notes: >
+  This framework requires a correct non-obvious insight — a wrong counterintuitive claim
+  damages credibility. Before using it, verify the insight is genuinely correct, not merely
+  surprising. The explanation must bridge the gap between intuition and reality. Avoid
+  counterintuitive claims that are merely contrarian without substance. Prefer this
+  framework when there is a genuinely correct non-obvious insight to share. For educational
+  and insight-sharing audiences, this framework is effective when the insight is correct
+  and well-explained. Do not overuse — insight fatigue sets in when every piece claims to
+  overturn common wisdom.

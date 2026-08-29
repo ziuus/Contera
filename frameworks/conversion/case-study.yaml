@@ -41,3 +41,13 @@ evidence: "theory: Exemplification, social proof, narrative persuasion, concrete
 confidence: Validated
 performance_history: none
 status: Untested in target domain
+status: Untested in target domain
+agent_notes: >
+  This framework requires a real, specific case with accurately reported results. Before
+  using it, verify the case is real and the results are accurately reported. Cherry-picked
+  or unrepresentative cases damage credibility. The case should include enough detail for
+  the audience to evaluate the claim. The agent should prefer this framework when there is
+  a real case that reflects the audience's situation or addresses their skepticism. For
+  B2B and professional audiences, this framework is broadly effective. Acknowledge
+  limitations or context where appropriate — overgeneralizing from a single case creates
+  skepticism. This framework pairs well with social proof and ROI argument.

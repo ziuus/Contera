@@ -32,9 +32,7 @@ Every framework in the library is represented as a machine-readable document con
 
 | Field | Type | Description |
 |-------|------|-------------|
-| `tags` | list of strings | Additional tags for retrieval and similarity matching. |
-| `notes` | string | Internal notes, caveats, or context not part of the core schema. |
-| `updated` | string | Date of last update in ISO 8601. |
+|| `agent_notes` | string | **Guidance specifically for the agent reading this framework.** How to reason about it, what to verify, when to use it, when to avoid it. This field is instructions for the agent, not part of the framework's knowledge content. |
 
 ## Evidence Statement Format
 
@@ -71,6 +69,36 @@ Each framework is stored as a YAML file named `<snake_case_name>.yaml` within th
 
 The file name should match the `name` field in snake_case. Multiple words use underscores.
 
+## Agent Reasoning Fields
+
+The agent reasons with frameworks using these fields in priority order:
+
+1. **`objective`** — Does this framework serve the human's objective?
+2. **`target_audiences`** — Does the audience match?
+3. **`best_use_cases`** — Does the context fit?
+4. **`psychological_mechanism`** — What mechanism drives this? Does it fit the topic?
+5. **`constraints`** — What must be true for this to work?
+6. **`anti_patterns`** — How is this commonly misused? Am I doing that?
+7. **`failure_modes`** — How can this fail? Is that risk acceptable?
+8. **`composable_with` / `incompatible_with`** — What can this combine with? What conflicts?
+9. **`confidence`** — How much evidence supports this? Should I weight it accordingly?
+10. **`agent_notes`** — Specific guidance for the agent. Follow it.
+
+The agent should never select a framework based on name alone or surface similarity. It should read the full YAML and reason through the fields.
+
+## Agent-First Workflow
+
+When the agent receives a content objective, it should follow this workflow:
+
+1. **Read relevant skills** — Use `skills/framework-selection.md` to understand how to reason about framework selection.
+2. **Read playbooks** — Check if a relevant pipeline exists in `playbooks/` (e.g., `high-engagement.yaml`, `high-conversion.yaml`, `authority.yaml`).
+3. **Read framework library** — Read the relevant frameworks from `frameworks/` based on the objective and audience.
+4. **Reason with frameworks** — Use the Agent Reasoning Fields to evaluate candidate frameworks.
+5. **Combine frameworks if appropriate** — Check `composable_with` and `incompatible_with` fields.
+6. **Generate content** — Use `skills/content-generation.md` to create content using the selected framework(s).
+7. **Critique content** — Use `skills/content-critique.md` to evaluate the generated content against framework constraints.
+8. **Present recommendation** — Return a structured recommendation to the human for approval.
+
 ## Validation
 
 A framework document is valid when:
@@ -80,3 +108,21 @@ A framework document is valid when:
 3. `confidence` is one of the five allowed values.
 4. `composable_with` and `incompatible_with` reference existing framework names or are empty.
 5. The evidence string follows the theory / evidence / hypothesis convention or is marked `none`.
+6. If `agent_notes` is present, it provides actionable guidance for the agent — not just restatement of the framework content.
+
+## Agent Reasoning Fields
+
+The agent reasons with frameworks using these fields in priority order:
+
+1. **`objective`** — Does this framework serve the human's objective?
+2. **`target_audiences`** — Does the audience match?
+3. **`best_use_cases`** — Does the context fit?
+4. **`psychological_mechanism`** — What mechanism drives this? Does it fit the topic?
+5. **`constraints`** — What must be true for this to work?
+6. **`anti_patterns`** — How is this commonly misused? Am I doing that?
+7. **`failure_modes`** — How can this fail? Is that risk acceptable?
+8. **`composable_with` / `incompatible_with`** — What can this combine with? What conflicts?
+9. **`confidence`** — How much evidence supports this? Should I weight it accordingly?
+10. **`agent_notes`** — Specific guidance for the agent. Follow it.
+
+The agent should never select a framework based on name alone or surface similarity. It should read the full YAML and reason through the fields.

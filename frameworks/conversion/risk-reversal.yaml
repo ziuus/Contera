@@ -43,3 +43,12 @@ evidence: "theory: Loss aversion (Kahneman & Tversky, 1979), risk perception and
 confidence: Strongly Validated
 performance_history: none
 status: Untested in target domain
+status: Untested in target domain
+agent_notes: >
+  This framework requires a real risk reversal — a fake guarantee destroys trust. Before
+  using it, verify the risk reversal is genuine, credible, and addresses a risk the audience
+  actually perceives. A risk reversal for a risk the audience does not care about is
+  ineffective. The agent should prefer this framework when perceived risk is a conversion
+  blocker. Risk reversal reduces the barrier but does not create value — the underlying
+  offer must still be compelling. For purchases, signups, and trials, this framework is
+  often effective. This framework pairs well with social proof and offer-value-stack.

@@ -1,49 +1,64 @@
 name: Data-Driven Revelation
 category: authority
-objective: Establish authority and generate interest by presenting data that reveals something non-obvious about the audience's domain.
-psychological_mechanism: Evidence authority and surprise. Data that reveals a non-obvious pattern combines credibility (it is evidence, not opinion) with the engagement of discovery. It positions the author as someone who looks at the data and finds meaning.
-target_audiences: Audiences in domains where data is available and valued. Audiences that respect empirical findings. Particularly effective when the data reveals something the audience did not already know.
-best_use_cases: Domains where data is available and valued and the audience respects empirical findings. Effective when the data reveals something the audience did not already know.
+objective: Establish authority by presenting a data-driven finding or observation that reveals something non-obvious or valuable to the audience.
+psychological_mechanism: Evidence-based authority and surprise via revelation. Data supports the authority claim objectively, while the revelation creates curiosity and attention. Audiences that value evidence find data-driven content credible and useful.
+target_audiences: Audiences that value data, evidence, and empirical observation. Technical, analytical, research-aware audiences.
+best_use_cases: When you have data, observations, or measurements that reveal something valuable or non-obvious. When the audience respects evidence. When you want to establish authority through demonstrated rigor.
 required_inputs:
-  - A data source or dataset relevant to the audience's domain.
-  - A non-obvious finding or pattern extracted from the data.
-  - Supporting data and method enough to be credible.
-  - Connection of the finding to implications.
-generation_process: Identify a relevant data source, extract a non-obvious finding, present the finding with supporting data and method enough to be credible, connect the finding to implications.
+  - Data, observations, or measurements that support a finding.
+  - Analysis that extracts a meaningful insight from the data.
+  - Understanding of what the audience already believes, so the revelation is genuinely revealing.
+generation_process: Gather or identify the data, analyze it to find a meaningful finding, verify the finding is accurate and supported, articulate the revelation clearly, connect it to an implication.
 structure:
-  - Identify a data source or dataset relevant to the audience's domain.
-  - Extract a non-obvious finding or pattern.
-  - Present the finding with the supporting data and method enough to be credible.
-  - Connect the finding to implications.
-constraints: The data and method must be accurately represented. The finding must be non-obvious and real, not a spurious pattern presented as insight. Data quality and interpretation quality are the authority determinants.
+  - Set up what's commonly believed or expected (so the revelation's value is clear).
+  - Present the data or observation.
+  - Reveal the finding or insight the data supports.
+  - Explain the analysis or reasoning briefly.
+  - Connect the revelation to a practical or conceptual implication.
+constraints: >
+  The data must be real and accurately presented. The finding must actually be supported
+  by the data. Avoid overclaiming what the data shows. The revelation should be
+  genuinely valuable or non-obvious to the audience.
 examples:
-  - "A post presenting data that reveals a non-obvious pattern about a tool, practice, or trend in the audience's domain."
-  - "An analysis of a dataset that surfaces a finding the audience had not considered."
+  - "A post presenting data that reveals a non-obvious pattern in how a technology or practice is actually used."
+  - "An analysis of measurements or observations that reveals something about performance, behavior, or outcomes."
 anti_patterns:
-  - Cherry-picked data.
-  - Spurious correlations presented as insight.
-  - Data without context or with misleading method.
+  - Data that is cherry-picked to support a predetermined conclusion.
+  - Overclaiming what the data supports.
+  - Data without a meaningful finding — just numbers without insight.
+  - Revelation that is obvious to the audience even if non-obvious to the author.
 failure_modes:
-  - Credibility loss if the data or interpretation is wrong.
-  - Audience skepticism if the finding is trivial or cherry-picked.
-  - Authority damage if data claims are later contradicted.
+  - Credibility damage if the data is inaccurate, cherry-picked, or overinterpreted.
+  - Audience skepticism if the finding is weak or obvious.
+  - The data is interesting but not actionable or valuable.
+  - Data quality issues that undermine the authority claim.
 recommended_metrics:
-  - saves
-  - shares
-  - comments
-  - profile_visits
+  - saves (if the data or finding is useful)
+  - shares (if the revelation is compelling)
+  - profile_visits (if the author becomes a source of data or analysis)
+  - comments (if the finding sparks discussion or correction)
 variants:
-  - Exploratory data revelation: surfacing a pattern through exploration.
-  - Counterintuitive data finding: data that contradicts common expectation.
-  - Benchmark data revelation: data comparing options or trends.
+  - Original data analysis: presenting analysis of data you collected or compiled.
+  - Third-party data revelation: presenting a finding from existing data that's underappreciated.
+  - Observation revelation: revealing a pattern from observations or measurements.
 composable_with:
   - original_insight
-  - research_breakdown
   - counterintuitive_insight
-  - visualization
-  - technical_analysis
-incompatible_with: none inherently; data-driven revelation is a content type that can combine with supporting frameworks
-evidence: "theory: Evidence authority, surprise and attention, data-driven credibility. evidence: Validated for authority and interest when the data and interpretation are sound; mechanism is strong. hypothesis: Effective when the data is real, the finding is non-obvious, and the interpretation is sound; risk is in data quality and interpretation."
-confidence: Validated
+  - research_breakdown
+  - curiosity_gap
+incompatible_with: social_proof (data-driven revelation is distinctive, not consensus-driven)
+evidence: >
+  theory: evidence-based authority, revelation as attention and engagement driver,
+  surprise via information gap. evidence: mechanism plausible; observed in data-driven
+  content that builds authority and engagement. hypothesis: Higher authority and
+  engagement effect than non-data equivalents when the data is real, the finding is
+  genuinely revealing, and the analysis is sound.
+confidence: Promising
 performance_history: none
 status: Untested
+agent_notes: >
+  The agent should verify data accuracy before presenting any data-driven framework.
+  This framework carries a credibility risk if the data is wrong or overinterpreted.
+  Prefer this framework when there is real data or observation to present. Do not
+  fabricate or inflate data to fit this framework — that produces content that damages
+  authority when discovered.

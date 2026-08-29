@@ -43,3 +43,12 @@ evidence: "theory: Perceived value, price anchoring, bundling effects, accumulat
 confidence: Validated
 performance_history: none
 status: Untested in target domain
+status: Untested in target domain
+agent_notes: >
+  This framework requires real value elements — inflated or fake elements are anti-patterns.
+  Before using it, verify each value element is genuine and the stack is coherent, not
+  padded with marginal items. The agent should prefer this framework for offers, service
+  pages, and lead magnets where perceived value is a conversion driver. A clear stack with
+  real elements increases perceived value and reduces friction. Avoid stacks that confuse
+  rather than clarify. This framework pairs well with risk reversal and social proof. The
+  agent should ensure the accumulated value is clearly anchored against the cost or effort.
