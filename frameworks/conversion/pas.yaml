@@ -12,7 +12,7 @@ required_inputs:
 generation_process: Identify the problem from the audience's perspective, articulate it in the audience's language, agitate by showing costs and stakes without manufacturing suffering, present the solution, make the next step clear.
 structure:
   - Name a specific problem the audience recognizes.
-  - Agitate: articulate the costs, frustrations, or stakes in a way that deepens recognition.
+  - "Agitate: articulate the costs, frustrations, or stakes in a way that deepens recognition."
   - Present a solution that addresses the problem.
   - Connect the solution to the audience's desired outcome.
 constraints: The problem must be real and recognizable to the audience. Agitation should amplify a genuine problem, not manufacture suffering. The solution should actually address the problem.
@@ -49,7 +49,6 @@ incompatible_with: pattern_interruption as the primary structure (PAS is a logic
 evidence: "theory: PAS is a foundational direct-response copywriting framework with strong mechanistic plausibility (problem recognition, tension, relief). evidence: Historically validated in direct response and sales; mechanism is well-understood. hypothesis: Effective when problem-fit and solution-credibility are high; reduced effectiveness when the audience does not recognize the problem."
 confidence: Validated
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This is one of the most durable conversion frameworks. The problem must be genuinely

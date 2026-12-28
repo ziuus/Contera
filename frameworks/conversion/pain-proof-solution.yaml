@@ -4,9 +4,17 @@ objective: Move the audience from recognition of a problem to commitment to a so
 psychological_mechanism: Problem recognition, evidential reassurance, and resolution. Adding proof between pain and solution addresses skepticism directly, reducing cognitive resistance to the solution claim. Evidence lowers the perceived risk of the solution being ineffective.
 target_audiences: Evidence-aware audiences. Skeptical audiences. B2B and technical audiences where proof matters. Contexts where the stakes of the decision are significant.
 best_use_cases: Contexts where skepticism is high or the stakes of the decision are significant. Evidence-aware audiences. B2B and technical audiences. Effective when the audience is informed and evidence-aware.
-required_inputs: A specific pain the audience recognizes; genuine proof that the solution works, relevant to the audience's decision criteria; a solution the proof supports; a clear next step.
+required_inputs:
+  - "A specific pain the audience recognizes"
+  - "genuine proof that the solution works, relevant to the audience's decision criteria"
+  - "a solution the proof supports"
+  - "a clear next step."
 generation_process: Articulate the pain in the audience's terms, select proof that addresses the audience's likely skepticism points, present the proof with honesty about scope, connect the solution to the pain via the proof, make the next step clear.
-structure: 1. Identify a specific pain or problem. 2. Present proof — evidence, data, case results, demonstration — that a solution works. 3. Present the solution as the path from pain to outcome. 4. Make the next step clear and low-friction.
+structure:
+  - "Identify a specific pain or problem."
+  - "Present proof — evidence, data, case results, demonstration — that a solution works."
+  - "Present the solution as the path from pain to outcome."
+  - "Make the next step clear and low-friction."
 constraints: Proof must be genuine and relevant. The proof should address the audience's likely skepticism. Avoid proof that is weak, cherry-picked, or misleading.
 examples:
   - A post naming a technical pain, showing data or a case that a solution works, then presenting the solution.
@@ -30,12 +38,16 @@ variants:
   - Pain → Proof (case study) → Solution.
   - Pain → Proof (data) → Solution.
   - Pain → Proof (demonstration) → Solution.
-composable_with: case_study, data_driven_revelation, demonstration, risk_reversal, objection_rebuttal
+composable_with:
+  - case_study
+  - data_driven_revelation
+  - demonstration
+  - risk_reversal
+  - objection_rebuttal
 incompatible_with: none inherently; it is a structural sequence that can accommodate various proof types
 evidence: "theory: Evidential influence, skepticism reduction, credibility through proof. evidence: Validated in evidence-sensitive audiences; mechanism is sound. hypothesis: More effective than PAS alone for skeptical or evidence-aware audiences; effectiveness depends on proof quality and relevance."
 confidence: Validated
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework is PAS with explicit evidence emphasis. The proof must be genuine and

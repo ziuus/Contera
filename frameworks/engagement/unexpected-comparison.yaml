@@ -48,7 +48,8 @@ evidence: >
   evidence: mechanism supported; effect on outcomes depends on the insight delivered.
   hypothesis: higher attention and memorability than non-comparison equivalents when
   the comparison is substantive and the insight is real.
-confidence: Promising (for attention and memorability); variable (for downstream outcomes)
+confidence: Promising
+confidence_notes: "Promising (for attention and memorability); variable (for downstream outcomes)"
 performance_history: none
 status: Untested in target domain
 agent_notes: >

@@ -51,7 +51,8 @@ evidence: >
   educational research supports the value of non-obvious but correct explanations.
   hypothesis: higher saves, shares, and profile visits than non-counterintuitive
   equivalents when the insight is correct and well-explained.
-confidence: Validated (mechanism); Promising (content application in target domain)
+confidence: Promising
+confidence_notes: "Validated (mechanism); Promising (content application in target domain)"
 performance_history: none
 status: Untested in target domain
 agent_notes: >

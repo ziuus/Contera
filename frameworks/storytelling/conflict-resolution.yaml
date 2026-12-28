@@ -11,7 +11,7 @@ required_inputs:
   - Connection of the resolution to an insight or takeaway.
 generation_process: Establish a specific conflict, build the tension toward a turning point, resolve the conflict meaningfully, connect the resolution to an insight or takeaway.
 structure:
-  - Establish a specific conflict: internal, interpersonal, technical, or situational.
+  - "Establish a specific conflict: internal, interpersonal, technical, or situational."
   - Build the tension toward a turning point.
   - Resolve the conflict in a way that is satisfying and meaningful.
   - Connect the resolution to an insight or takeaway.
@@ -39,7 +39,11 @@ variants:
   - Internal conflict to resolution: a conflict within the narrator or protagonist.
   - External conflict to resolution: a conflict with an external force or party.
   - Technical conflict to resolution: a technical problem or design challenge and its resolution.
-composable_with: story_lesson, failure_insight, transformation, debate_trigger
+composable_with:
+  - story_lesson
+  - failure_insight
+  - transformation
+  - debate_trigger
 incompatible_with: none inherently; conflict to resolution is a content type
 evidence: >
   theory: Narrative tension, resolution and satisfaction, dramatic structure,
@@ -49,7 +53,6 @@ evidence: >
   effectiveness.
 confidence: Validated
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework requires a genuine, specific conflict — vague or manufactured conflict is

@@ -32,7 +32,8 @@ Every framework in the library is represented as a machine-readable document con
 
 | Field | Type | Description |
 |-------|------|-------------|
-|| `agent_notes` | string | **Guidance specifically for the agent reading this framework.** How to reason about it, what to verify, when to use it, when to avoid it. This field is instructions for the agent, not part of the framework's knowledge content. |
+| `agent_notes` | string | **Guidance specifically for the agent reading this framework.** How to reason about it, what to verify, when to use it, when to avoid it. This field is instructions for the agent, not part of the framework's knowledge content. |
+| `confidence_notes` | string | Optional scope and caveats retained alongside the domain-specific `confidence` enum. Use the enum for filtering, and read this note before interpreting it. |
 
 ## Evidence Statement Format
 

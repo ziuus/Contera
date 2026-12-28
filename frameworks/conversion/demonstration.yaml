@@ -35,12 +35,16 @@ variants:
   - Recorded demonstration (video, screenshots, step-by-step).
   - Data demonstration (showing the result via data).
   - Before-after demonstration (showing the change).
-composable_with: before_after, case_study, data_driven_revelation, pain_proof_solution, visual_contradiction
+composable_with:
+  - before_after
+  - case_study
+  - data_driven_revelation
+  - pain_proof_solution
+  - visual_contradiction
 incompatible_with: none inherently; demonstration is a content type that can combine with many frameworks
 evidence: "theory: Direct evidence, reduction of abstraction, visual persuasion, show-don't-tell. evidence: Validated in product and methodology contexts; mechanism is strong; authenticity and relevance are the constraints. hypothesis: Effective when authentic, relevant, and connected to the audience's decision; staging and narrowness undermine effectiveness."
 confidence: Validated
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework requires a real demonstration — staged or misleading demonstrations damage

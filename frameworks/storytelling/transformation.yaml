@@ -12,7 +12,7 @@ required_inputs:
 generation_process: Establish the starting state concretely, describe the journey, show the transformed state with specificity, draw out what made the transformation possible, connect to the audience.
 structure:
   - Establish the starting state concretely.
-  - Describe the journey: the work, challenges, learning, or intervention.
+  - "Describe the journey: the work, challenges, learning, or intervention."
   - Show the transformed state with specificity.
   - Draw out what made the transformation possible and what the audience can learn.
 constraints: >
@@ -39,7 +39,12 @@ variants:
   - Personal transformation: an individual's change.
   - Team or organizational transformation: a group's change.
   - Product or system transformation: a result or system's change.
-composable_with: before_after, story_lesson, case_study, demonstration, data_driven_revelation
+composable_with:
+  - before_after
+  - story_lesson
+  - case_study
+  - demonstration
+  - data_driven_revelation
 incompatible_with: none inherently; transformation is a content type
 evidence: >
   theory: Narrative arc, outcome visualization, hope and inspiration, identity
@@ -48,7 +53,6 @@ evidence: >
   credibility of the transformation is the key constraint.
 confidence: Validated
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework requires a credible transformation — exaggerated or unrealistic change

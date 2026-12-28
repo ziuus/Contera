@@ -37,12 +37,16 @@ variants:
   - Tiered stack (basic, standard, premium).
   - Component stack (list of included elements).
   - Value-anchor stack (stack value first, then present cost).
-composable_with: risk_reversal, social_proof, roi_argument, pain_proof_solution, case_study
+composable_with:
+  - risk_reversal
+  - social_proof
+  - roi_argument
+  - pain_proof_solution
+  - case_study
 incompatible_with: none inherently; value stacking is an offer presentation structure
 evidence: "theory: Perceived value, price anchoring, bundling effects, accumulation and combination effects. evidence: Validated in offer and sales contexts; mechanism is sound; genuineness and coherence of value elements are the constraints. hypothesis: Effective when value elements are genuine and the stack is coherent; padding and confusion undermine effectiveness."
 confidence: Validated
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework requires real value elements — inflated or fake elements are anti-patterns.

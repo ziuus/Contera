@@ -14,7 +14,7 @@ structure:
   - Define the cost of the status quo or the investment required.
   - Quantify or estimate the return, savings, or value created.
   - Address the time frame and risk.
-  - Make the decision concrete: what is gained, what is spent, what is the net effect.
+  - "Make the decision concrete: what is gained, what is spent, what is the net effect."
 constraints: ROI claims must be plausible and ideally grounded in real data or clear assumptions. The audience must actually make decisions in ROI terms. Avoid false precision.
 examples:
   - A post arguing for a tooling investment by quantifying the time or cost saved versus the investment.
@@ -48,7 +48,6 @@ incompatible_with: frameworks that appeal primarily to emotion or identity witho
 evidence: "theory: Loss aversion (Kahneman & Tversky, 1979), cost-benefit evaluation, economic decision-making, framing. evidence: Validated for business and economic decision contexts; mechanism is sound. hypothesis: Effective for audiences that decide on economic grounds; audience fit and number quality are the constraints."
 confidence: Validated
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework requires plausible ROI claims — invented numbers damage credibility. Before

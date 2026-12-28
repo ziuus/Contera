@@ -49,7 +49,8 @@ evidence: >
   validated for attention capture in many contexts; the mechanism is well-supported.
   hypothesis: higher view-through and engagement than non-gap equivalents when the
   gap is genuine and the resolution is delivered.
-confidence: Validated (mechanism); Promising (content application)
+confidence: Promising
+confidence_notes: "Validated (mechanism); Promising (content application)"
 performance_history: none
 status: Untested in target domain
 agent_notes: >

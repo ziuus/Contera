@@ -48,7 +48,8 @@ evidence: >
   quality of engagement variable. hypothesis: higher comment volume and engagement
   than non-debate equivalents when the debate is genuine and well-framed, with
   variable quality of engagement.
-confidence: Promising (for engagement volume); variable (for engagement quality)
+confidence: Promising
+confidence_notes: "Promising (for engagement volume); variable (for engagement quality)"
 performance_history: none
 status: Untested in target domain
 agent_notes: >

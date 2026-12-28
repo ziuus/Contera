@@ -53,7 +53,6 @@ evidence: >
 confidence: Validated
 performance_history: none
 status: Untested in target domain
-status: Untested in target domain
 agent_notes: >
   This framework requires a real, compelling story — fabricated stories damage trust. Before
   using it, verify the story is genuine and the lesson actually follows from it. A

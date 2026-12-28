@@ -12,9 +12,9 @@ required_inputs:
 generation_process: Identify a result the audience cares about, show the genuine process or context behind it, be honest about what is shown, connect the behind-the-scenes to something the audience values.
 structure:
   - Identify a result, product, or outcome the audience cares about.
-  - Show the process, context, or reality behind it: the work, the decisions, the mess, the environment.
+  - "Show the process, context, or reality behind it: the work, the decisions, the mess, the environment."
   - Be honest about what is shown; selective disclosure can backfire.
-  - Connect the behind-the-scenes to something the audience values: learning, realism, access, humanity.
+  - "Connect the behind-the-scenes to something the audience values: learning, realism, access, humanity."
 constraints: >
   What is shown should be genuine; staged behind-the-scenes destroys the effect.
   The disclosure should add value, not merely expose for exposure's sake. Consider
@@ -39,7 +39,12 @@ variants:
   - Process behind-the-scenes: showing how something was made or done.
   - Failure behind-the-scenes: showing the reality behind a failure.
   - Work-environment behind-the-scenes: showing the context and environment of the work.
-composable_with: journey, failure_insight, transformation, demonstration, story_lesson
+composable_with:
+  - journey
+  - failure_insight
+  - transformation
+  - demonstration
+  - story_lesson
 incompatible_with: none inherently; behind-the-scenes is a content type
 evidence: >
   theory: Authenticity, intimacy, disclosure and connection, process transparency,
@@ -48,7 +53,6 @@ evidence: >
   staged or valueless behind-the-scenes undermines effectiveness.
 confidence: Promising
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework requires genuine behind-the-scenes access — fabricated or staged content

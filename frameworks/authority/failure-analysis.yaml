@@ -54,7 +54,6 @@ evidence: >
 confidence: Promising
 performance_history: none
 status: Untested
-status: Untested
 agent_notes: >
   This framework requires a genuine failure with real insight — do not fabricate or
   inflate failures for content. Before using it, verify the failure is real and the

@@ -49,7 +49,8 @@ evidence: >
   higher engagement and anticipation than non-prediction equivalents when the
   prediction is specific and the author has credibility, with follow-up engagement
   at evaluation time.
-confidence: Promising (for engagement and anticipation); variable (for credibility effects)
+confidence: Promising
+confidence_notes: "Promising (for engagement and anticipation); variable (for credibility effects)"
 performance_history: none
 status: Untested in target domain
 agent_notes: >

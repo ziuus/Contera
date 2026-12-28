@@ -11,7 +11,7 @@ required_inputs:
 generation_process: Identify the specific risk the audience perceives, design or select a risk reversal that addresses it credibly, present the risk reversal concretely and clearly, make the path to action low-friction, ensure the risk reversal is operationally real.
 structure:
   - Identify the audience's perceived risk in acting.
-  - Explicitly reverse or reduce that risk: guarantee, trial, refund, onboarding safety, evidence that downside is minimal.
+  - "Explicitly reverse or reduce that risk: guarantee, trial, refund, onboarding safety, evidence that downside is minimal."
   - Make the risk reversal concrete and credible.
   - Make the path to action clear and low-friction.
 constraints: The risk reversal must be real and credible; a fake guarantee destroys trust. It must address a risk the audience actually perceives. Risk reversal reduces barrier but does not create value; the underlying offer must still be compelling.
@@ -37,12 +37,16 @@ variants:
   - Free trial (time-limited or feature-limited).
   - Onboarding safety (easy exit, no long-term commitment).
   - Proof of safety (data or evidence that downside is minimal).
-composable_with: offer_value_stack, social_proof, objection_rebuttal, case_study, pas
+composable_with:
+  - offer_value_stack
+  - social_proof
+  - objection_rebuttal
+  - case_study
+  - pas
 incompatible_with: none inherently; risk reversal is a structural element that can combine with many frameworks
 evidence: "theory: Loss aversion (Kahneman & Tversky, 1979), risk perception and reduction, guarantee effects in direct response, risk reversal. evidence: Strongly validated in direct response and conversion contexts; mechanism is robust; credibility and relevance are the constraints. hypothesis: Effective when the risk reversal is real, credible, and addresses a real perceived risk; fake or irrelevant risk reversals backfire."
 confidence: Strongly Validated
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework requires a real risk reversal — a fake guarantee destroys trust. Before
