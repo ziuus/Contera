@@ -10,7 +10,7 @@ required_inputs:
   - Relevance to the audience's situation or decision criteria.
 generation_process: Select a case that is representative or instructive, describe the context concretely, describe the approach in enough detail to be evaluable, present results with specificity and honesty, draw conclusions and connect to the audience, acknowledge scope.
 structure:
-  - Set the context: who, what situation, what challenge.
+  - "Set the context: who, what situation, what challenge."
   - Describe the approach or intervention in detail enough to be evaluable.
   - Present the results with specificity.
   - Draw a conclusion or lesson, and connect to the audience's situation where appropriate.
@@ -35,12 +35,16 @@ variants:
   - Before-after case study (state before, intervention, state after).
   - Data-grounded case study (quantitative results emphasized).
   - Narrative case study (story emphasis, results secondary).
-composable_with: before_after, pain_proof_solution, social_proof, storytelling, roi_argument
+composable_with:
+  - before_after
+  - pain_proof_solution
+  - social_proof
+  - storytelling
+  - roi_argument
 incompatible_with: none inherently; case study is a content type that can be structured in multiple ways
 evidence: "theory: Exemplification, social proof, narrative persuasion, concreteness. evidence: Validated widely; mechanism is strong; quality and representativeness of the case are the constraints. hypothesis: Effective when the case is real, detailed, and relevant; credibility and transferability depend on case quality."
 confidence: Validated
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework requires a real, specific case with accurately reported results. Before

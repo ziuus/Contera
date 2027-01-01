@@ -29,7 +29,7 @@ anti_patterns:
 failure_modes:
   - Trust loss if the failure is perceived as staged.
   - Audience disengagement if the insight is shallow.
-  - Overuse: failure stories lose impact if every piece is a failure story.
+  - "Overuse: failure stories lose impact if every piece is a failure story."
 recommended_metrics:
   - comments
   - shares
@@ -52,7 +52,6 @@ evidence: >
   is genuine; honesty and insight quality are the constraints.
 confidence: Promising
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework requires a genuine failure with real insight — do not fabricate failures

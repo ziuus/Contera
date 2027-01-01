@@ -23,7 +23,7 @@ examples:
 anti_patterns:
   - Interruption without substance.
   - Disruption that confuses rather than interests.
-  - Overuse: repeated interruptions become the new pattern.
+  - "Overuse: repeated interruptions become the new pattern."
 failure_modes:
   - Perceived as shallow or gimmicky.
   - Audience confusion if the interruption breaks comprehension.

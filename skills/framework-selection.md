@@ -31,7 +31,7 @@ Scan `frameworks/<category>/` for frameworks that serve the objective. Each YAML
 - `anti_patterns` — how it's commonly misused
 - `failure_modes` — how it can fail
 - `composable_with` / `incompatible_with` — what it combines with
-- `confidence` — how much evidence supports it
+- `confidence` — how much evidence supports it; read `confidence_notes` when present for the domain and caveats
 
 ### Step 3: Filter by objective
 Keep only frameworks whose `objective` aligns with the human's stated objective. A framework optimized for engagement is not a good primary choice for a conversion objective, even if it could be composed in.

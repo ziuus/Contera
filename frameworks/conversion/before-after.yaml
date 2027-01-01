@@ -4,9 +4,17 @@ objective: Make the value of a solution or change tangible by contrasting a befo
 psychological_mechanism: Anchoring and contrast, plus outcome visualization. The before state anchors the audience in a recognized or imaginable situation. The after state presents a preferable outcome. The contrast makes the value of the change concrete and emotionally accessible. Outcome visualization makes the future state feel attainable.
 target_audiences: Audiences that can recognize the before state. Audiences for whom the after state is desirable. Audiences that value concrete demonstration of value or change.
 best_use_cases: Transformation narratives. Product or service value demonstration. Personal or organizational change stories. Contexts where showing the contrast is persuasive.
-required_inputs: A recognizable before state for the audience; a desirable after state that is credible and relevant; a believable path from before to after; ground truth (real example, data, or demonstration).
+required_inputs:
+  - "A recognizable before state for the audience"
+  - "a desirable after state that is credible and relevant"
+  - "a believable path from before to after"
+  - "ground truth (real example, data, or demonstration)."
 generation_process: Describe the before state in concrete terms the audience recognizes, describe the after state in concrete desirable terms, show the path of what changed, ground the contrast in a real example or credible data, connect to the audience.
-structure: 1. Describe the before state in specific, relatable terms. 2. Describe the after state in specific, desirable terms. 3. Make the path from before to after tangible. 4. Ground the contrast in reality.
+structure:
+  - "Describe the before state in specific, relatable terms."
+  - "Describe the after state in specific, desirable terms."
+  - "Make the path from before to after tangible."
+  - "Ground the contrast in reality."
 constraints: The before and after must be credible; exaggerated contrast erodes trust. The after state should be desirable and relevant. Avoid implying effortless transformation if the work is real.
 examples:
   - A post showing a team's deployment process before and after a change, with the outcomes.
@@ -28,12 +36,16 @@ variants:
   - Customer transformation: someone else's before/after.
   - System transformation: a process or system improved.
   - Data-grounded before/after: measured before and after states.
-composable_with: case_study, storytelling, demonstration, pas, data_driven_revelation
+composable_with:
+  - case_study
+  - storytelling
+  - demonstration
+  - pas
+  - data_driven_revelation
 incompatible_with: none inherently; before/after is a representational structure that can combine with many frameworks
 evidence: "theory: Contrast effect, anchoring, outcome visualization, mental simulation. evidence: Validated in transformation and demonstration contexts; mechanism is strong. hypothesis: Effective for making value tangible; credibility of the contrast is the key constraint."
 confidence: Validated
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework requires a credible before and after — exaggerated contrast erodes trust.

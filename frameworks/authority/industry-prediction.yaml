@@ -54,7 +54,6 @@ evidence: >
 confidence: Promising
 performance_history: none
 status: Untested
-status: Untested
 agent_notes: >
   This framework requires a reasoned prediction based on understanding of industry
   trajectory, not a guess or a desire for engagement. Before using it, verify the

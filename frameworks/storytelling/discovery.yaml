@@ -41,7 +41,12 @@ variants:
   - Data-driven discovery: discovery through data investigation.
   - Observation-driven discovery: discovery through observation.
   - Reasoning-driven discovery: discovery through reasoning.
-composable_with: data_driven_revelation, research_breakdown, technical_analysis, curiosity_gap, story_lesson
+composable_with:
+  - data_driven_revelation
+  - research_breakdown
+  - technical_analysis
+  - curiosity_gap
+  - story_lesson
 incompatible_with: none inherently; discovery is a content type
 evidence: >
   theory: Curiosity, participatory learning, realization moment and memory, shared
@@ -50,7 +55,6 @@ evidence: >
   discovery is valuable; fake or trivial discoveries undermine effectiveness.
 confidence: Promising
 performance_history: none
-status: Untested in target domain
 status: Untested in target domain
 agent_notes: >
   This framework requires a genuine process of discovery — the audience should experience

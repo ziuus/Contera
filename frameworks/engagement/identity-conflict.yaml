@@ -28,7 +28,7 @@ anti_patterns:
 failure_modes:
   - Backlash from perceived moralizing.
   - Audience disidentification from the creator if the framing feels hostile.
-  - Overshooting: the tension is too threatening and the audience disengages rather than engages.
+  - "Overshooting: the tension is too threatening and the audience disengages rather than engages."
 recommended_metrics:
   - comments (self-reflection, admission, debate)
   - shares (if identity-resonant)
